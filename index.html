@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psikiyatri hemşireliği kılavuzu</title>
+<meta name="claude:search" content="Psikiyatri ve ruh sağlığı hemşireliği için Türkçe başvuru ve öğrenme uygulaması. Tarihçe, hemşirelik kuramları, tanı sistemleri, ruhsal hastalıklar, psikofarmakoloji, psikososyal girişimler ve güncel bakım yaklaşımları bölümlere ayrılmış kartlarda sunulur, arama kutusuyla taranır. Bilgi yarışması, eşleştirme, vaka çalışması ve kavram kartları içeren bir oyun bölümü vardır. Ders kitabı özeti, klinik cep kılavuzu ve hemşirelik eğitimi aracı gibi okunabilir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c171b);
+--ink:light-dark(#10232a,#e4eef0);
+--soft:light-dark(#4b5f66,#a9bcc1);
+--deep:light-dark(#0e3a46,#0a2a33);
+--deep-ink:#f2f8f9;
+--sea:light-dark(#e5f0f2,#13262c);
+--line:light-dark(#cddde1,#24404a);
+--acc:light-dark(#d9482b,#ff7a5c);
+--ok:light-dark(#1d6b4a,#6fd3a4);
+--bad:light-dark(#b3261e,#ff8a80);
+--card:light-dark(#ffffff,#102026);
+--serif:"Literata",Georgia,"Times New Roman",serif;
+--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.4vw,52px)}
+h2{font-size:clamp(28px,3.8vw,40px)}
+h3{font-size:21px;line-height:1.25}
+p{margin:0 0 .9em;max-width:70ch}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+li{margin:.2em 0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--deep-ink);padding:10px max(5vw,16px) 0}
+.tb{max-width:1240px;margin:0 auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{font-family:var(--serif);font-weight:600;font-size:19px;color:var(--deep-ink);text-decoration:none;flex:1 1 200px}
+.srch{flex:1 1 280px;position:relative}
+.srch input{width:100%;font:16px var(--sans);padding:10px 14px;min-height:44px;border-radius:10px;border:1px solid #3d6c78;background:#0b2f39;color:#f2f8f9}
+.srch input::placeholder{color:#a9c4cb}
+nav.sec{max-width:1240px;margin:8px auto 0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+nav.sec a{flex:none;color:#cfe3e7;text-decoration:none;padding:10px 12px;min-height:44px;border-bottom:3px solid transparent;font-size:15px}
+nav.sec a[aria-current=page]{color:#fff;border-bottom-color:#ff7a5c}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero{background:var(--deep);color:var(--deep-ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p{color:#d6e7ea;font-size:17px}
+.hero svg{width:100%;height:auto;display:block}
+.note{border-left:4px solid var(--acc);background:var(--sea);padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 1.2em;max-width:80ch}
+.hero .note{background:#0b2f39;color:#e8f2f4}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.tile{display:block;text-decoration:none;background:var(--sea);border-radius:14px;padding:18px;min-height:44px}
+.tile b{font-family:var(--serif);font-size:20px;display:block;margin-bottom:4px}
+.tile span{color:var(--soft);font-size:15px}
+.tile:hover{outline:2px solid var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;margin-bottom:1.5em}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.c h3{margin-bottom:.35em}
+.c p:last-child,.c ul:last-child{margin-bottom:0}
+.lead{font-size:17px;color:var(--soft);max-width:75ch}
+details.d{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 12px}
+details.d>summary{cursor:pointer;padding:16px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:baseline;min-height:44px}
+details.d>summary::-webkit-details-marker{display:none}
+details.d>summary h3{margin:0;font-size:20px}
+details.d>summary small{color:var(--soft);font-size:14px;flex:none}
+details.d>summary::after{content:"+";font:600 22px var(--sans);color:var(--acc);flex:none}
+details.d[open]>summary::after{content:"−"}
+details.d .in{padding:0 18px 16px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 24px}
+.k{font-weight:600;color:var(--acc);font-size:14px;margin:.6em 0 .2em}
+.tl{display:grid;gap:0;margin:0 0 1.5em;max-width:900px}
+.tl div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tl b{font-family:var(--serif);font-size:20px;color:var(--acc)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0;margin:0 0 1.5em;counter-reset:s}
+.steps div{padding:14px 16px;border-top:4px solid var(--deep);background:var(--sea)}
+.steps div:nth-child(even){background:var(--card)}
+.steps b{display:block;font-family:var(--serif);font-size:18px;margin-bottom:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 1.2em}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--sea)}
+.pill{display:inline-block;font-size:13px;padding:2px 9px;border-radius:99px;background:var(--sea);color:var(--soft);margin:2px 4px 2px 0}
+cite{font-style:normal;color:var(--soft);font-size:14px}
+.hit{outline:3px solid var(--acc);outline-offset:3px;transition:outline-color 1s}
+#sonuc ol{list-style:none;padding:0}
+#sonuc li{margin:0 0 10px}
+#sonuc button{all:unset;cursor:pointer;display:block;width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-height:44px}
+#sonuc button:focus-visible{outline:3px solid var(--acc)}
+#sonuc b{display:block}
+#sonuc small{color:var(--soft)}
+.refs li{margin:0 0 .7em;padding-left:.3em}
+.refs a{overflow-wrap:anywhere}
+/* oyunlar */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.tabs button,.btn{font:500 16px var(--sans);min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.game{background:var(--sea);border-radius:16px;padding:clamp(16px,3vw,28px);max-width:900px}
+.opts{display:grid;gap:10px;margin:12px 0}
+.opts button{text-align:left;font:16px/1.45 var(--sans);padding:12px 14px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.opts button.ok{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.opts button.no{border-color:var(--bad);box-shadow:inset 4px 0 0 var(--bad)}
+.fb{padding:12px 14px;border-radius:10px;background:var(--card);margin:8px 0}
+.meter{height:10px;background:var(--card);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.meter i{display:block;height:100%;background:var(--acc);width:0}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.mt div{display:grid;gap:8px;align-content:start}
+.mt button{font:15px/1.4 var(--sans);text-align:left;padding:10px 12px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.mt button.sel{outline:3px solid var(--acc)}
+.mt button.done{opacity:.55;border-color:var(--ok);cursor:default}
+.mt button.x{border-color:var(--bad)}
+.fc{display:block;width:100%;min-height:200px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:24px;font:inherit;cursor:pointer;text-align:center}
+.fc b{font-family:var(--serif);font-size:28px;display:block}
+.fc span{display:block;font-size:17px;max-width:60ch;margin:0 auto}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+footer{background:var(--deep);color:#cfe3e7;font-size:15px}
+footer p{max-width:none}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mt{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}.tl div{grid-template-columns:64px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top">
+ <div class="tb">
+  <a class="brand" href="#ana">Psikiyatri hemşireliği kılavuzu</a>
+  <div class="srch"><label for="q" style="position:absolute;left:-9999px">Kılavuzda ara</label><input id="q" type="search" placeholder="Ara: lityum, Peplau, deliryum, güvenlik planı…" autocomplete="off"></div>
+ </div>
+ <nav class="sec" aria-label="Bölümler">
+  <a href="#ana">Ana sayfa</a><a href="#tarihce">Tarihçe</a><a href="#kuramlar">Kavramlar ve kuramlar</a><a href="#tanilar">Tanılar</a><a href="#hastaliklar">Hastalıklar</a><a href="#tedavi">Tedavi süreçleri</a><a href="#roller">Roller</a><a href="#guncel">Güncel yaklaşımlar</a><a href="#oyunlar">Oyunlar</a><a href="#kaynaklar">Kaynaklar</a>
+ </nav>
+</header>
+
+<main>
+
+<section class="band" id="sonuc" hidden>
+ <div class="wrap">
+  <h2 id="sonuc-baslik">Arama sonuçları</h2>
+  <ol id="sonuc-liste"></ol>
+ </div>
+</section>
+
+<!-- ANA SAYFA -->
+<section class="view" id="v-ana" data-n="Ana sayfa">
+ <div class="band hero">
+  <div class="wrap">
+   <div>
+    <h1>Psikiyatri hemşireliği kılavuzu</h1>
+    <p>Psikiyatri hemşireliğinin tarihsel gelişimini, kavramsal temellerini, tanı sistemlerini, sık görülen ruhsal hastalıkları, tedavi süreçlerini ve güncel bakım yaklaşımlarını bir arada sunan başvuru ve öğrenme aracı. Her bölüm hakemli literatüre ve güncel klinik kılavuzlara dayanır, kaynakların tamamı son bölümde bağlantılarıyla yer alır.</p>
+    <p class="note">Bu uygulama eğitim amaçlıdır. Klinik kararlar kurum protokollerine, güncel ulusal kılavuzlara, hekim istemine ve ekip değerlendirmesine dayanmalıdır. İlaç dozları ve izlem aralıkları ülkeye ve kuruma göre değişebilir.</p>
+   </div>
+   <svg viewBox="0 0 520 330" role="img" aria-label="Peplau'ya göre hemşire ile hasta arasındaki ilişkinin dört evresi: yönelim, tanımlama, yararlanma ve çözülme">
+    <defs>
+     <linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16505f"/><stop offset="1" stop-color="#0e3a46"/></linearGradient>
+     <linearGradient id="gw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f8f9d"/><stop offset="1" stop-color="#ff7a5c"/></linearGradient>
+    </defs>
+    <rect width="520" height="330" rx="18" fill="url(#gs)"/>
+    <path d="M0 268 C 120 238 200 290 300 262 S 460 240 520 258 V330 H0Z" fill="#0b2f39"/>
+    <path d="M86 196 C 160 96 360 96 434 196" fill="none" stroke="url(#gw)" stroke-width="10" stroke-linecap="round"/>
+    <g font-family="Inter,system-ui,sans-serif" font-size="13" fill="#f2f8f9" text-anchor="middle">
+     <circle cx="128" cy="150" r="17" fill="#2f8f9d" stroke="#f2f8f9" stroke-width="2"/><text x="128" y="155" font-weight="600">1</text>
+     <circle cx="208" cy="114" r="17" fill="#3f9aa0" stroke="#f2f8f9" stroke-width="2"/><text x="208" y="119" font-weight="600">2</text>
+     <circle cx="312" cy="114" r="17" fill="#c9735c" stroke="#f2f8f9" stroke-width="2"/><text x="312" y="119" font-weight="600">3</text>
+     <circle cx="392" cy="150" r="17" fill="#ff7a5c" stroke="#f2f8f9" stroke-width="2"/><text x="392" y="155" font-weight="600">4</text>
+     <text x="112" y="118">Yönelim</text>
+     <text x="200" y="80">Tanımlama</text>
+     <text x="322" y="80">Yararlanma</text>
+     <text x="412" y="118">Çözülme</text>
+    </g>
+    <g>
+     <ellipse cx="86" cy="276" rx="44" ry="8" fill="#082630"/>
+     <path d="M56 274 C 56 228 116 228 116 274Z" fill="#e5f0f2"/>
+     <path d="M86 230 C 100 232 112 246 116 274 L 96 274Z" fill="#b9d3d8"/>
+     <circle cx="86" cy="212" r="19" fill="#f4d8c4"/>
+     <path d="M67 206 C 70 188 104 188 105 206 C 96 200 78 200 67 206Z" fill="#3a2a22"/>
+     <rect x="78" y="244" width="16" height="4" rx="2" fill="#d9482b"/>
+     <ellipse cx="434" cy="276" rx="44" ry="8" fill="#082630"/>
+     <path d="M404 274 C 404 228 464 228 464 274Z" fill="#ff9a80"/>
+     <path d="M434 230 C 448 232 460 246 464 274 L 444 274Z" fill="#d9725d"/>
+     <circle cx="434" cy="212" r="19" fill="#e9c2a6"/>
+     <path d="M415 210 C 412 186 456 184 453 210 C 446 200 424 200 415 210Z" fill="#5b4033"/>
+    </g>
+    <g font-family="Inter,system-ui,sans-serif" font-size="13" fill="#d6e7ea" text-anchor="middle">
+     <text x="86" y="308">Hemşire</text><text x="434" y="308">Hasta</text>
+     <text x="260" y="196" font-size="14" fill="#f2f8f9">Terapötik ilişki</text>
+     <text x="260" y="216" font-size="12">Peplau, 1952</text>
+    </g>
+   </svg>
+  </div>
+ </div>
+ <div class="band">
+  <div class="wrap">
+   <h2>Bölümler</h2>
+   <div class="tiles">
+    <a class="tile" href="#tarihce"><b>Tarihçe</b><span>McLean Okulu'ndan Türkiye'deki uzmanlaşmaya uzanan gelişim çizgisi</span></a>
+    <a class="tile" href="#kuramlar"><b>Kavramlar ve kuramlar</b><span>Terapötik ilişki, hemşirelik süreci, Peplau, Travelbee, Orem, Neuman, Gelgit Modeli</span></a>
+    <a class="tile" href="#tanilar"><b>Tanılar</b><span>DSM-5-TR, ICD-11, NANDA-I, ruhsal durum ve risk değerlendirmesi</span></a>
+    <a class="tile" href="#hastaliklar"><b>Hastalıklar</b><span>Psikotik, duygudurum, anksiyete, travma, yeme, madde, nörobilişsel ve kişilik bozuklukları</span></a>
+    <a class="tile" href="#tedavi"><b>Tedavi süreçleri</b><span>Psikofarmakoloji, EKT, psikososyal girişimler, de-eskalasyon, zorlamanın azaltılması</span></a>
+    <a class="tile" href="#roller"><b>Roller</b><span>Temel ve ileri uygulama, çalışma alanları, Türkiye'deki yasal çerçeve</span></a>
+    <a class="tile" href="#guncel"><b>Güncel yaklaşımlar</b><span>İyileşme, travma bilgili bakım, Safewards, hak temelli hizmet, fiziksel sağlık, dijital ruh sağlığı</span></a>
+    <a class="tile" href="#oyunlar"><b>Oyunlar</b><span>Bilgi yarışması, eşleştirme, vaka çalışması ve kavram kartları</span></a>
+    <a class="tile" href="#kaynaklar"><b>Kaynaklar</b><span>Doğrulanmış 37 kaynak, DOI ve bağlantılarıyla</span></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- TARİHÇE -->
+<section class="view" id="v-tarihce" data-n="Tarihçe" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Gözetimden terapötik ilişkiye</h2>
+  <p class="lead">Psikiyatri hemşireliği, eğitimsiz bakıcıların güvenlik ve fiziksel bakımla sınırlı kaldığı akıl hastanelerinden, kişilerarası ilişkiyi tedavinin merkezine koyan bir uzmanlık alanına doğru gelişti. Aşağıdaki kronoloji büyük ölçüde Özbaş ve Buzlu'nun (2011) derlemesine dayanır.</p>
+
+  <h3>Dönemler</h3>
+  <div class="steps">
+   <div data-t="Gözetim dönemi"><b>Gözetim</b>18. ve 19. yüzyıl. Eğitimsiz bakıcılar, kapatma ve fiziksel bakım odaklı hizmet.</div>
+   <div data-t="Profesyonelleşme dönemi"><b>Profesyonelleşme</b>1882 ile 1940'lar arası. Okullar, ilk ders kitabı ve üniversite programları.</div>
+   <div data-t="Kişilerarası dönem"><b>Kişilerarası dönem</b>1950'ler. Peplau terapötik ilişkiyi hemşireliğin özü olarak tanımladı.</div>
+   <div data-t="Toplum ruh sağlığı dönemi"><b>Toplum ruh sağlığı</b>1960'lar ile 1980'ler. Hastaneden topluma geçiş, standartlar ve sertifikasyon.</div>
+   <div data-t="Kanıt, iyileşme ve haklar dönemi"><b>Kanıt, iyileşme, haklar</b>1990'lardan bugüne. Kişisel iyileşme vizyonu, kanıta dayalı uygulama, hak temelli hizmet.</div>
+  </div>
+
+  <h3>Dünyada kilometre taşları</h3>
+  <div class="tl">
+   <div data-t="1751 Pennsylvania Hastanesi"><b>1751</b><span>Philadelphia'daki Pennsylvania Hastanesi psikiyatrik hasta kabul eden ilk genel hastane oldu.</span></div>
+   <div data-t="1773 Williamsburg ilk psikiyatri hastanesi"><b>1773</b><span>Virginia, Williamsburg'da ilk psikiyatri hastanesi açıldı. Bakım 1882'ye dek eğitimsiz görevlilerce yürütüldü.</span></div>
+   <div data-t="1882 Linda Richards McLean"><b>1882</b><span>Linda Richards ve Dr. Edward Cowles, Massachusetts'teki McLean Asylum'da iki yıllık hemşirelik okulunu başlattı. Bu tarih alanın başlangıcı kabul edilir. Richards Amerika'nın ilk psikiyatri hemşiresi olarak anılır.</span></div>
+   <div data-t="1913 Johns Hopkins psikiyatri hemşireliği dersi"><b>1913</b><span>Effie Jane Taylor, Johns Hopkins hemşirelik programına psikiyatri hemşireliği dersini ekledi.</span></div>
+   <div data-t="1920 ilk psikiyatri hemşireliği ders kitabı Harriet Bailey"><b>1920</b><span>Harriet Bailey'nin <i>Nursing Mental Disease</i> adlı kitabı alanın ilk ders kitabı oldu.</span></div>
+   <div data-t="1946 Ulusal Ruh Sağlığı Yasası"><b>1946</b><span>ABD'de Ulusal Ruh Sağlığı Yasası hemşire dahil ruh sağlığı profesyonellerinin eğitimini finanse etti.</span></div>
+   <div data-t="1952 Peplau kişilerarası ilişkiler"><b>1952</b><span>Hildegard Peplau <i>Interpersonal Relations in Nursing</i> ile alanın ilk kuramsal çerçevesini yayımladı.</span></div>
+   <div data-t="1955 Rutgers ilk yüksek lisans programı"><b>1955</b><span>Rutgers Üniversitesi'nde ilk psikiyatri hemşireliği yüksek lisans programı açıldı.</span></div>
+   <div data-t="1963 Toplum Ruh Sağlığı Merkezleri Yasası"><b>1963</b><span>Toplum Ruh Sağlığı Merkezleri Yasası çıktı. <i>Perspectives in Psychiatric Care</i> ve <i>Journal of Psychosocial Nursing and Mental Health Services</i> yayına başladı.</span></div>
+   <div data-t="1967 ANA psikiyatri hemşireliği bildirgesi"><b>1967</b><span>Amerikan Hemşireler Birliği psikiyatri hemşireliği uygulamasına ilişkin bildirgesini yayımladı.</span></div>
+   <div data-t="1973 ANA standartlar sertifikasyon"><b>1973</b><span>ANA, psikiyatri ve ruh sağlığı hemşireliği bakım standartlarını ve sertifika programını oluşturdu.</span></div>
+   <div data-t="1993 Anthony iyileşme vizyonu"><b>1993</b><span>Anthony, kişisel iyileşmeyi ruh sağlığı hizmetlerinin yol gösterici vizyonu olarak tanımladı.</span></div>
+   <div data-t="2014 Safewards SAMHSA travma"><b>2014</b><span>Safewards modeli (Bowers, 2014) ve SAMHSA'nın travma bilgili yaklaşım rehberi yayımlandı.</span></div>
+   <div data-t="2021 DSÖ toplum ruh sağlığı rehberi"><b>2021</b><span>Dünya Sağlık Örgütü kişi merkezli ve hak temelli toplum ruh sağlığı hizmetleri rehberini yayımladı.</span></div>
+   <div data-t="2022 ICD-11 DSM-5-TR ANA kapsam standartlar"><b>2022</b><span>ICD-11 yürürlüğe girdi, DSM-5-TR yayımlandı, ANA, APNA ve ISPN psikiyatri ve ruh sağlığı hemşireliği kapsam ve standartlarının 2022 baskısını yayımladı.</span></div>
+  </div>
+
+  <h3>Türkiye'de gelişim</h3>
+  <div class="tl">
+   <div data-t="1950 öncesi Türkiye psikiyatri klinikleri"><b>1950 öncesi</b><span>Pek çok psikiyatri kliniğinde bakım, iyileşmekte olan hastalar ve hemşirelik eğitimi almamış kişilerce sürdürülüyordu.</span></div>
+   <div data-t="1955 hemşirelik yüksekokulları psikiyatri dersi"><b>1955</b><span>Yeni açılan hemşirelik yüksekokullarının programlarına psikiyatri hemşireliği dersi girdi.</span></div>
+   <div data-t="1963 sağlık kolejleri"><b>1963</b><span>Ders sağlık kolejlerinin programlarına eklendi.</span></div>
+   <div data-t="1964 Bakırköy Nebahat Kum Hacettepe"><b>1964</b><span>Bakırköy Ruh ve Sinir Hastalıkları Hastanesi'nde yardımcı hemşire kursları açıldı. Nebahat Kum, Hacettepe Üniversitesi Hemşirelik Yüksekokulu'nda psikiyatri hemşireliği öğretmeye başladı. Kum, Türkiye'de psikiyatri hemşireliğinde doktora yapan ilk hemşiredir.</span></div>
+   <div data-t="1969 Florence Nightingale Hemşirelik Yüksekokulu"><b>1969</b><span>İstanbul Üniversitesi Florence Nightingale Hemşirelik Yüksekokulu'nda ders, Perihan Velioğlu, İkbal Aksoy ve Çaylan Pektekin'in hazırladığı notlarla verilmeye başlandı.</span></div>
+   <div data-t="1981 Aysel Kumral ilk Türkçe kitap"><b>1981</b><span>Aysel Kumral alandaki ilk Türkçe kitabı çevirdi.</span></div>
+   <div data-t="2000 Psikiyatri Hemşireleri Derneği"><b>2000</b><span>Psikiyatri Hemşireleri Derneği kuruldu.</span></div>
+   <div data-t="2007 Hemşirelik Kanunu uzman hemşire Psikiyatri Hemşireliği Günleri"><b>2007</b><span>Nisan ayında I. Ulusal Psikiyatri Hemşireliği Günleri Ankara'da yapıldı. 25 Nisan 2007'de kabul edilen Hemşirelik Kanunu değişikliğiyle lisansüstü eğitimini tamamlayanlara uzman hemşire unvanı tanındı.</span></div>
+   <div data-t="2008 psikiyatri klinik hemşireleri sertifika programı"><b>2008</b><span>Psikiyatri kliniğinde çalışan hemşirelere yönelik ilk sertifika programı İstanbul'da düzenlendi.</span></div>
+   <div data-t="2011 Hemşirelik Yönetmeliği psikiyatri hemşiresi rolleri"><b>2011</b><span>19 Nisan 2011 tarihli Hemşirelik Yönetmeliği değişikliğiyle psikiyatri hemşiresinin görev ve yetkileri tanımlandı.</span></div>
+   <div data-t="Doktora tezleri 1977-2012"><b>1977–2012</b><span>Bu dönemde 87 psikiyatri hemşireliği doktora tezi tamamlandı, tezlerin yarısından fazlası yarı deneysel desendeydi (Tel ve Sabancıoğulları, 2014).</span></div>
+  </div>
+  <p><cite>Kaynaklar: Özbaş ve Buzlu (2011), Tel ve Sabancıoğulları (2014), Anthony (1993), Bowers (2014), SAMHSA (2014), WHO (2021, 2022), ANA, APNA ve ISPN (2022).</cite></p>
+ </div></div>
+</section>
+
+<!-- KAVRAMLAR VE KURAMLAR -->
+<section class="view" id="v-kuramlar" data-n="Kavramlar ve kuramlar" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Kavramsal temeller</h2>
+  <p class="lead">Psikiyatri hemşireliğinde temel araç hemşirenin kendisidir. Aşağıdaki kavramlar, ilişkinin terapötik niteliğini koruyan ve klinik akıl yürütmeyi yönlendiren yapı taşlarıdır.</p>
+  <div class="grid">
+   <div class="c" data-t="Terapötik ilişki"><h3>Terapötik ilişki</h3><p>Hastanın gereksinimlerine odaklanan, amacı belli, zamanla sınırlı ve profesyonel sınırları olan ilişki. Hemşirenin kendini terapötik amaçla kullanması bu ilişkinin dayanağıdır (Peplau, 1997).</p></div>
+   <div class="c" data-t="Terapötik iletişim teknikleri"><h3>Terapötik iletişim</h3><p>Etkin dinleme, açık uçlu soru, yansıtma, açıklığa kavuşturma, odaklama, özetleme ve sessizliği bilinçli kullanma. Klişe güvenceler, öğüt verme, yargılama ve konuyu değiştirme ilişkiyi zayıflatır.</p></div>
+   <div class="c" data-t="Öz farkındalık"><h3>Öz farkındalık</h3><p>Hemşirenin değerlerini, duygusal tepkilerini ve önyargılarını tanıması. Karşı aktarımın fark edilmesini ve klinik süpervizyonun verimli kullanılmasını kolaylaştırır.</p></div>
+   <div class="c" data-t="Aktarım ve karşı aktarım"><h3>Aktarım ve karşı aktarım</h3><p>Geçmiş ilişkilere ait duygu ve beklentilerin bakım ilişkisine taşınması. Ekip içi tartışma ve süpervizyon bu süreçlerin yönetiminde başlıca araçlardır.</p></div>
+   <div class="c" data-t="Profesyonel sınırlar"><h3>Profesyonel sınırlar</h3><p>Hastanın yararına olan ve açıkça tartışılabilen sınır geçişleri ile hastayı istismar riskine açan sınır ihlalleri birbirinden ayrılır. Ölçüt, eylemin kimin gereksinimine hizmet ettiğidir.</p></div>
+   <div class="c" data-t="Biyopsikososyal model stres diyatez"><h3>Biyopsikososyal ve stres-diyatez modeli</h3><p>Ruhsal bozuklukların genetik ve nörobiyolojik yatkınlık ile psikososyal stresörlerin etkileşimi içinde ortaya çıktığını varsayar. Hemşirelik değerlendirmesini biyolojik, psikolojik ve sosyal alanların tümüne yayar.</p></div>
+   <div class="c" data-t="Stres ve baş etme Lazarus Folkman"><h3>Stres ve baş etme</h3><p>Lazarus ve Folkman'ın (1984) bilişsel değerlendirme modeli, birincil ve ikincil değerlendirmeyi, sorun odaklı ve duygu odaklı baş etmeyi ayırt eder. Kriz müdahalesi ve psikoeğitimin kuramsal zeminlerinden biridir.</p></div>
+   <div class="c" data-t="Damgalama"><h3>Damgalama</h3><p>Kamusal damga, içselleştirilmiş damga ve yapısal damga yardım aramayı, tedaviye katılımı ve toplumsal katılımı geciktirir. Hemşirenin dili ve kayıt biçimi damgalamayı azaltan ya da pekiştiren bir etkendir.</p></div>
+   <div class="c" data-t="Kişisel iyileşme recovery"><h3>Kişisel iyileşme</h3><p>Belirtiler sürse de doyurucu, umutlu ve katkı sunan bir yaşam kurma süreci (Anthony, 1993). Klinik iyileşmeden ayrı ele alınan, kişinin kendi tanımladığı bir yolculuktur.</p></div>
+  </div>
+
+  <h2>Psikiyatride hemşirelik süreci</h2>
+  <div class="steps">
+   <div data-t="Veri toplama ruhsal durum"><b>Veri toplama</b>Öykü, ruhsal durum değerlendirmesi, risk ve güçlü yönler, fiziksel sağlık, aile ve sosyal destek.</div>
+   <div data-t="Hemşirelik tanılama"><b>Tanılama</b>NANDA-I tanıları, sorun, ilişkili faktörler ve tanımlayıcı özellikler biçiminde.</div>
+   <div data-t="Planlama hedef"><b>Planlama</b>Kişiyle birlikte belirlenen, ölçülebilir ve kişinin kendi sözcükleriyle ifade edilen hedefler.</div>
+   <div data-t="Uygulama girişim"><b>Uygulama</b>Terapötik ilişki, psikoeğitim, ilaç yönetimi, terapötik ortam, kriz müdahalesi.</div>
+   <div data-t="Değerlendirme"><b>Değerlendirme</b>Hedeflere ulaşma düzeyi, kişinin geri bildirimi ve planın güncellenmesi.</div>
+  </div>
+
+  <h2>Hemşirelik kuramları</h2>
+  <details class="d" data-t="Peplau Kişilerarası İlişkiler Kuramı"><summary><h3>Peplau: Kişilerarası İlişkiler Kuramı</h3><small>1952</small></summary><div class="in">
+   <p>Hildegard Peplau hemşireliği, hasta ile hemşirenin birlikte öğrenip geliştiği kişilerarası ve terapötik bir süreç olarak tanımladı. Kuram, psikiyatri hemşireliğinin ilk kuramsal çerçevesidir.</p>
+   <div class="cols">
+    <div><p class="k">İlişkinin evreleri</p><ul><li><b>Yönelim:</b> Kişi yardım arar, hemşire ile tanışır, sorun birlikte tanımlanır.</li><li><b>Tanımlama:</b> Kişi yardım edebilecek kişilerle özdeşim kurar, duygularını ifade eder.</li><li><b>Yararlanma:</b> Kişi sunulan hizmetlerden tam olarak yararlanır, bağımsızlığı artar.</li><li><b>Çözülme:</b> Hedefler karşılanır, ilişki planlı biçimde sonlanır.</li></ul><p>Peplau (1997) süreci yönelim, çalışma ve sonlanma olarak üç evrede de özetler.</p></div>
+    <div><p class="k">Hemşire rolleri</p><p>Yabancı, kaynak kişi, öğretici, danışman, vekil ve lider. Teknik uzmanlık bu rollere eşlik eder.</p><p class="k">Anksiyete düzeyleri</p><p>Hafif, orta, ağır ve panik. Algı alanı daraldıkça öğrenme olanağı azalır, girişimin dili ve yoğunluğu düzeye göre ayarlanır.</p><p class="k">Klinik kullanım</p><p>Akut servis kabulü, bireysel görüşme planı, taburculuğa hazırlıkta ilişkinin sonlandırılması.</p></div>
+   </div>
+   <cite>Peplau (1952), Peplau (1997)</cite>
+  </div></details>
+
+  <details class="d" data-t="Travelbee İnsandan İnsana İlişki Modeli"><summary><h3>Travelbee: İnsandan İnsana İlişki Modeli</h3><small>1971</small></summary><div class="in">
+   <p>Joyce Travelbee hemşireliğin amacını, kişinin ve ailenin hastalık ve acı deneyimini önlemesine, onunla baş etmesine ve bu deneyimde anlam bulmasına yardım etmek olarak tanımladı. Rol etiketlerinin ötesinde iki insanın karşılaşmasını vurgular.</p>
+   <div class="cols">
+    <div><p class="k">Evreler</p><ul><li>İlk karşılaşma</li><li>Kimliklerin ortaya çıkışı</li><li>Empati</li><li>Sempati</li><li>Karşılıklı anlayış ve uyum (rapport)</li></ul></div>
+    <div><p class="k">Klinik kullanım</p><p>Depresyon, umutsuzluk, yas ve kronik ruhsal hastalıkta anlam arayışı. Umut, iletişim ve acı kavramları bakım planının merkezine alınır.</p></div>
+   </div>
+   <cite>Travelbee (1971)</cite>
+  </div></details>
+
+  <details class="d" data-t="Orem Öz Bakım Eksikliği Kuramı"><summary><h3>Orem: Öz Bakım Eksikliği Kuramı</h3><small>2001, 6. baskı</small></summary><div class="in">
+   <p>Dorothea Orem'e göre hemşirelik, kişinin öz bakım gereksinimleri ile öz bakım gücü arasında açık oluştuğunda devreye girer.</p>
+   <div class="cols">
+    <div><p class="k">Öz bakım gereksinimleri</p><ul><li>Evrensel (hava, su, besin, boşaltım, etkinlik ve dinlenme, yalnızlık ve sosyal etkileşim dengesi, tehlikelerden korunma)</li><li>Gelişimsel</li><li>Sağlıktan sapmaya bağlı</li></ul></div>
+    <div><p class="k">Hemşirelik sistemleri</p><ul><li><b>Tümüyle karşılayan:</b> Örneğin katatoni ya da ağır deliryumda.</li><li><b>Kısmen karşılayan:</b> Hemşire ve kişi sorumluluğu paylaşır.</li><li><b>Destekleyici-eğitici:</b> Kişi öz bakımını yürütür, hemşire rehberlik eder.</li></ul></div>
+   </div>
+   <p>Ağır ruhsal hastalıkta günlük yaşam becerilerinin değerlendirilmesi, taburculuk planı ve toplum temelli izlem için uygun bir çerçevedir.</p>
+   <cite>Orem (2001)</cite>
+  </div></details>
+
+  <details class="d" data-t="Neuman Sistemler Modeli"><summary><h3>Neuman: Sistemler Modeli</h3><small>2011, 5. baskı</small></summary><div class="in">
+   <p>Danışan, fizyolojik, psikolojik, sosyokültürel, gelişimsel ve spiritüel değişkenlerden oluşan açık bir sistemdir. Çekirdek yapı, esnek savunma hattı, normal savunma hattı ve direnç hatlarıyla korunur.</p>
+   <div class="cols">
+    <div><p class="k">Stresörler</p><p>Kişi içi, kişilerarası ve kişi dışı.</p></div>
+    <div><p class="k">Girişim düzeyleri</p><ul><li><b>Birincil koruma:</b> Risk azaltma, ruh sağlığını geliştirme.</li><li><b>İkincil koruma:</b> Erken tanı ve tedavi, kriz müdahalesi.</li><li><b>Üçüncül koruma:</b> Rehabilitasyon, yinelemenin önlenmesi.</li></ul></div>
+   </div>
+   <cite>Neuman ve Fawcett (2011)</cite>
+  </div></details>
+
+  <details class="d" data-t="Gelgit Modeli Tidal Model Barker"><summary><h3>Barker: Gelgit (Tidal) Modeli</h3><small>2001, 2005</small></summary><div class="in">
+   <p>Phil Barker ve Poppy Buchanan-Barker'ın geliştirdiği iyileşme odaklı bir psikiyatri hemşireliği modelidir. Yaşam deneyimini su metaforuyla anlatır, kişinin kendi hikâyesini ve kendi dilini bakımın merkezine koyar. Peplau'nun kişilerarası geleneğini sürdürür ve güçlendirme süreçlerini ekler (Barker, 2001).</p>
+   <div class="cols">
+    <div><p class="k">Üç alan</p><ul><li><b>Benlik:</b> Güvenlik ve anlam.</li><li><b>Dünya:</b> Kişinin deneyimlerinin anlaşılması.</li><li><b>Diğerleri:</b> Destek ilişkileri ve hizmetler.</li></ul></div>
+    <div><p class="k">On taahhüt</p><ol><li>Sesine değer ver</li><li>Dile saygı göster</li><li>Gerçek bir merak geliştir</li><li>Çırak ol</li><li>Eldeki araçları kullan</li><li>Bir sonraki adımı birlikte tasarla</li><li>Zaman armağan et</li><li>Kişisel bilgeliği ortaya çıkar</li><li>Değişimin sürekli olduğunu bil</li><li>Şeffaf ol</li></ol></div>
+   </div>
+   <cite>Barker (2001), Barker ve Buchanan-Barker (2005)</cite>
+  </div></details>
+
+  <h2>Destekleyici kuram ve modeller</h2>
+  <div class="grid">
+   <div class="c" data-t="Transteoretik Model değişim evreleri Prochaska"><h3>Transteoretik model</h3><p>Değişim evreleri: niyet öncesi, niyet, hazırlık, eylem ve sürdürme. Hazırlık evresi modelin sonraki sürümlerinde eklenmiştir. Madde kullanımı ve tedaviye katılımda girişimin evreye uyarlanmasını sağlar.</p><cite>Prochaska ve DiClemente (1983)</cite></div>
+   <div class="c" data-t="Motivasyonel görüşme dört süreç"><h3>Motivasyonel görüşme</h3><p>Kişinin kendi değişim nedenlerini güçlendiren iş birliğine dayalı görüşme yöntemi. Dört süreç: ilişki kurma, odaklanma, açığa çıkarma ve planlama.</p><cite>Miller ve Rollnick (2013)</cite></div>
+   <div class="c" data-t="Diyalektik davranış terapisi DBT kuram"><h3>Diyalektik davranış terapisi</h3><p>Kabul ve değişim arasındaki diyalektiğe dayanır. Bilinçli farkındalık, sıkıntıya dayanma, duygu düzenleme ve kişilerarası etkililik becerileri hemşirelik girişimlerine uyarlanabilir.</p><cite>Linehan (1993)</cite></div>
+   <div class="c" data-t="CHIME iyileşme çerçevesi"><h3>CHIME çerçevesi</h3><p>Kişisel iyileşmenin beş süreci: bağlantılılık, umut ve iyimserlik, kimlik, yaşamda anlam ve güçlenme. Güncel yaklaşımlar bölümünde ayrıntılandırılmıştır.</p><cite>Leamy ve ark. (2011)</cite></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- TANILAR -->
+<section class="view" id="v-tanilar" data-n="Tanılar" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Tanı sistemleri ve değerlendirme</h2>
+  <p class="lead">Tıbbi tanı bozukluğu adlandırır. Hemşirelik tanısı ise kişinin bu duruma verdiği yanıtı ve bakım gereksinimini tanımlar. İkisi birlikte bakım planının dayanağını oluşturur.</p>
+  <div class="grid">
+   <div class="c" data-t="DSM-5-TR"><h3>DSM-5-TR</h3><p>Amerikan Psikiyatri Birliği'nin 2022'de yayımladığı DSM-5 metin revizyonu. Uzamış yas bozukluğu yeni tanı olarak eklendi, intihar davranışı ve intihar dışı kendine zarar verme için klinik kayıtta kullanılabilecek semptom kodları getirildi, metinler güncel literatüre göre yenilendi.</p><cite>APA (2022)</cite></div>
+   <div class="c" data-t="ICD-11 06 bölüm ruhsal davranışsal nörogelişimsel"><h3>ICD-11, 06. bölüm</h3><p>1 Ocak 2022'de yürürlüğe girdi. Öne çıkan değişiklikler: şizofreni alt tiplerinin kaldırılıp belirti alanı tanımlayıcılarının getirilmesi, karmaşık TSSB, uzamış yas bozukluğu ve oyun oynama bozukluğu tanıları, kişilik bozukluğunda şiddet düzeyi ve belirgin özellik alanlarına dayanan boyutsal yapı.</p><cite>WHO (2022)</cite></div>
+   <div class="c" data-t="NANDA-I hemşirelik tanıları 2024-2026"><h3>NANDA-I 2024–2026</h3><p>Tanılar alanlar ve sınıflar altında düzenlenir. Sorun odaklı tanı, tanı etiketi, ilişkili faktörler ve tanımlayıcı özelliklerle yazılır. Risk tanıları risk faktörleriyle, sağlığı geliştirme tanıları kişinin hazır oluşuyla ifade edilir. Baskılar arasında etiket ve kodlar değişebildiğinden kurumda kullanılan güncel Türkçe çeviri esas alınmalıdır.</p><cite>Herdman, Kamitsuru ve Lopes (2024)</cite></div>
+  </div>
+
+  <h3>Psikiyatride sık kullanılan hemşirelik tanıları</h3>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Hemşirelik tanısı</th><th>Sık görüldüğü durumlar</th><th>Örnek hedef</th></tr></thead>
+   <tbody>
+    <tr data-t="İntihar davranışı riski"><td>İntihar davranışı riski</td><td>Depresyon, bipolar depresyon, madde kullanımı, yakın dönem kayıp ya da taburculuk</td><td>Kişi güvenlik planını birlikte hazırlar, kriz anında başvuracağı kişileri sayar</td></tr>
+    <tr data-t="Başkalarına yönelik şiddet riski"><td>Başkalarına yönelik şiddet riski</td><td>Akut psikoz, mani, intoksikasyon, deliryum</td><td>Gerilim arttığında sakinleşme yöntemlerinden birini kullanır</td></tr>
+    <tr data-t="Kendine zarar verme riski kendine yönelik şiddet"><td>Kendine zarar verme riski</td><td>Sınırda kişilik örüntüsü, travma öyküsü, depresyon</td><td>Dürtü anında en az bir alternatif baş etme becerisini uygular</td></tr>
+    <tr data-t="Anksiyete hemşirelik tanısı"><td>Anksiyete</td><td>Anksiyete bozuklukları, akut stres, yoksunluk</td><td>Anksiyete düzeyini 0–10 arası derecelendirir, nefes egzersizini uygular</td></tr>
+    <tr data-t="Etkisiz baş etme"><td>Etkisiz baş etme</td><td>Uyum güçlükleri, madde kullanımı, kronik stres</td><td>İki uyumlu baş etme yolunu tanımlar ve dener</td></tr>
+    <tr data-t="Sosyal izolasyon"><td>Sosyal izolasyon</td><td>Şizofrenide negatif belirtiler, depresyon</td><td>Günde en az bir grup etkinliğine katılır</td></tr>
+    <tr data-t="Kronik düşük benlik saygısı"><td>Kronik düşük benlik saygısı</td><td>Depresyon, kişilik bozuklukları, damgalanma</td><td>Kendine ait üç güçlü yönü ifade eder</td></tr>
+    <tr data-t="Umutsuzluk"><td>Umutsuzluk</td><td>Depresyon, kronik hastalık, yinelenen yatışlar</td><td>Yakın gelecek için ulaşılabilir bir hedef belirtir</td></tr>
+    <tr data-t="Uyku örüntüsünde bozulma insomnia"><td>Uyku örüntüsünde bozulma</td><td>Mani, depresyon, anksiyete, yoksunluk</td><td>Uyku günlüğü tutar, uyku hijyeni önerilerini uygular</td></tr>
+    <tr data-t="Öz bakım eksikliği"><td>Öz bakım eksikliği</td><td>Ağır psikoz, katatoni, demans, ağır depresyon</td><td>Temel öz bakım etkinliklerini artan bağımsızlıkla yürütür</td></tr>
+    <tr data-t="Akut konfüzyon"><td>Akut konfüzyon</td><td>Deliryum, alkol yoksunluğu, ilaç etkileşimleri</td><td>Yönelimi korunur, düşme ve yaralanma olmaz</td></tr>
+    <tr data-t="Etkisiz sağlık yönetimi tedavi uyumu"><td>Etkisiz sağlık yönetimi</td><td>Tedaviye katılımda güçlük, içgörü azlığı</td><td>İlaçlarının adını, amacını ve izlem planını açıklar</td></tr>
+   </tbody>
+  </table></div>
+
+  <h3>Ruhsal durum değerlendirmesi</h3>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Alan</th><th>Değerlendirilen özellikler</th></tr></thead>
+   <tbody>
+    <tr data-t="Görünüm ve davranış"><td>Görünüm ve davranış</td><td>Öz bakım, giyim, göz teması, psikomotor etkinlik, alışılmadık hareketler, görüşmeye katılım</td></tr>
+    <tr data-t="Konuşma"><td>Konuşma</td><td>Hız, miktar, ses tonu, basınçlı konuşma, konuşma azlığı</td></tr>
+    <tr data-t="Duygudurum ve duygulanım"><td>Duygudurum ve duygulanım</td><td>Kişinin kendi tanımladığı duygudurum, gözlenen duygulanımın yoğunluğu, uygunluğu ve değişkenliği</td></tr>
+    <tr data-t="Düşünce süreci"><td>Düşünce süreci</td><td>Çağrışımlarda çözülme, düşünce uçuşması, tanjansiyellik, çevresellik, düşünce blokajı</td></tr>
+    <tr data-t="Düşünce içeriği sanrı"><td>Düşünce içeriği</td><td>Sanrılar, obsesyonlar, aşırı değer verilmiş düşünceler, intihar ya da şiddet düşünceleri</td></tr>
+    <tr data-t="Algı halüsinasyon"><td>Algı</td><td>Halüsinasyonlar (emir veren işitsel halüsinasyonlar ayrıca sorulur), illüzyonlar, depersonalizasyon, derealizasyon</td></tr>
+    <tr data-t="Bilişsel işlevler"><td>Bilişsel işlevler</td><td>Bilinç düzeyi, yönelim, dikkat, bellek, soyut düşünme</td></tr>
+    <tr data-t="İçgörü ve yargılama"><td>İçgörü ve yargılama</td><td>Hastalığın ve tedavi gereksiniminin farkındalığı, günlük kararların güvenliği</td></tr>
+   </tbody>
+  </table></div>
+
+  <h3>İntihar ve kendine zarar verme: güncel değerlendirme anlayışı</h3>
+  <div class="grid">
+   <div class="c" data-t="NICE NG225 risk ölçekleri psikososyal değerlendirme"><h3>Psikososyal değerlendirme</h3><p>NICE NG225, risk değerlendirme araç ve ölçeklerinin gelecekteki intiharı ya da kendine zarar vermeyi öngörmek amacıyla ve kimin tedavi alacağına karar vermek için kullanılmamasını önerir. Odak, kişinin gereksinimleri, güçlü yönleri, bağlamı ve risk etkenlerini birlikte ele alan, kişiyle yapılan psikososyal değerlendirmedir.</p><cite>NICE (2022b)</cite></div>
+   <div class="c" data-t="Güvenlik planı Stanley Brown"><h3>Güvenlik planı</h3><ol><li>Kriz öncesi uyarı işaretleri</li><li>Kişinin kendi baş etme stratejileri</li><li>Dikkati dağıtan kişi ve sosyal ortamlar</li><li>Yardım istenebilecek yakınlar</li><li>Profesyonel ve kriz kaynakları (Türkiye'de acil durumda 112)</li><li>Ortamın güvenli hale getirilmesi ve araçlara erişimin kısıtlanması</li></ol><cite>Stanley ve Brown (2012)</cite></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- HASTALIKLAR -->
+<section class="view" id="v-hastaliklar" data-n="Hastalıklar" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Psikiyatrik hastalıklar ve hemşirelik bakımı</h2>
+  <p class="lead">Her kartta temel klinik özellikler, ICD-11 kodu, hemşirelik değerlendirmesinin odağı, olası hemşirelik tanıları, girişimler ve tedavide kanıt notları yer alır. ICD-11 kodları MMS sürümüne göredir, kullanım öncesinde güncel sürümden doğrulanmalıdır.</p>
+
+  <details class="d" data-t="Şizofreni ve psikotik bozukluklar"><summary><h3>Şizofreni ve diğer psikotik bozukluklar</h3><small>ICD-11 6A20</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Klinik özellikler</p><p>Pozitif belirtiler (sanrı, halüsinasyon, dezorganize konuşma ve davranış), negatif belirtiler (duygulanımda küntleşme, aloji, abuli, anhedoni, sosyal geri çekilme) ve bilişsel bozulma. DSM-5-TR'de belirgin belirtiler en az bir ay, bozukluğun belirtileri toplamda en az altı ay sürer. ICD-11 en az bir aylık belirti süresini esas alır.</p>
+    <p class="k">Değerlendirme odağı</p><p>Halüsinasyonların içeriği ve emir verici nitelik, sanrılarla ilişkili risk, öz bakım, uyku, beslenme, madde kullanımı, ilaç yan etkileri ve metabolik göstergeler, aile yükü.</p></div>
+    <div><p class="k">Olası hemşirelik tanıları</p><p>Başkalarına yönelik şiddet riski, sosyal izolasyon, öz bakım eksikliği, etkisiz sağlık yönetimi.</p>
+    <p class="k">Girişimler</p><ul><li>Algılanan deneyimi kabul edip içeriği doğrulamadan duyguya yanıt vermek, sanrıyla tartışmaya girmemek.</li><li>Emir veren sesleri doğrudan sormak, kişinin işe yarayan baş etme yollarını (müzik, konuşma, etkinlik) desteklemek.</li><li>Kısa, açık ve tutarlı iletişim, uyaranları azaltılmış terapötik ortam.</li><li>İlaç psikoeğitimi, yan etki ve metabolik izlem, aileye psikoeğitim.</li></ul></div>
+   </div>
+   <p class="k">Tedavide kanıt notu</p><p>Huhn ve arkadaşlarının (2019) 32 oral antipsikotiği karşılaştıran ağ meta-analizinde etkililik farkları küçük ancak tutarlı, yan etki farkları daha belirgin bulundu. NICE CG178 ilk atak ve sonrasında antipsikotik ile birlikte bireysel bilişsel davranışçı terapi ve aile müdahalesini, en az iki farklı antipsikotiğe yeterli yanıt alınamadığında klozapini önerir.</p>
+   <cite>APA (2022), WHO (2022), Huhn ve ark. (2019), NICE (2014a)</cite>
+  </div></details>
+
+  <details class="d" data-t="Bipolar bozukluk mani"><summary><h3>Bipolar bozukluk</h3><small>ICD-11 6A60, 6A61</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Klinik özellikler</p><p>Bipolar I'de en az bir manik epizot (DSM-5-TR'de en az bir hafta ya da hastane yatışı gerektiren süre), bipolar II'de hipomani (en az dört gün) ve majör depresif epizotlar. Uyku gereksiniminde azalma, düşünce uçuşması, basınçlı konuşma, riskli davranışlar.</p>
+    <p class="k">Değerlendirme odağı</p><p>Uyku, sıvı ve besin alımı, yorgunluk, finansal ve cinsel riskler, saldırganlık, lityum düzeyi ve toksisite belirtileri, erken uyarı işaretleri.</p></div>
+    <div><p class="k">Olası hemşirelik tanıları</p><p>Başkalarına yönelik şiddet riski, uyku örüntüsünde bozulma, beslenme dengesizliği, etkisiz sağlık yönetimi.</p>
+    <p class="k">Girişimler</p><ul><li>Uyaranı azaltılmış ortam, kısa ve net cümleler, tutarlı ve saygılı sınır koyma.</li><li>Elde taşınabilir yüksek kalorili besinler ve sıvı, uyku düzeni.</li><li>Fiziksel enerjiyi yönlendiren tek kişilik etkinlikler.</li><li>Duygudurum günlüğü, erken uyarı işaretleri ve kriz planı üzerine psikoeğitim.</li></ul></div>
+   </div>
+   <p class="k">Tedavide kanıt notu</p><p>NICE CG185 uzun dönem tedavide ilk seçenek olarak lityumu önerir. Valproat, doğurganlık çağındaki kadınlarda teratojenite riski nedeniyle önerilmez. Akut manide antipsikotikler kullanılır.</p>
+   <cite>APA (2022), NICE (2014b)</cite>
+  </div></details>
+
+  <details class="d" data-t="Majör depresif bozukluk depresyon"><summary><h3>Majör depresif bozukluk</h3><small>ICD-11 6A70, 6A71</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Klinik özellikler</p><p>En az iki hafta süren, depresif duygudurum ya da ilgi ve zevk kaybından en az birini içeren beş ya da daha fazla belirti: uyku ve iştah değişikliği, psikomotor değişiklik, yorgunluk, değersizlik ya da suçluluk, konsantrasyon güçlüğü, ölüm ve intihar düşünceleri.</p>
+    <p class="k">Değerlendirme odağı</p><p>İntihar düşüncesi, planı ve hazırlığı, umutsuzluk, beslenme ve sıvı alımı, uyku, öz bakım, sosyal destek, psikotik belirtiler.</p></div>
+    <div><p class="k">Olası hemşirelik tanıları</p><p>İntihar davranışı riski, umutsuzluk, kronik düşük benlik saygısı, sosyal izolasyon, uyku örüntüsünde bozulma.</p>
+    <p class="k">Girişimler</p><ul><li>Güvenlik planı ve düzenli güvenlik görüşmeleri.</li><li>Davranışsal aktivasyon: küçük, ulaşılabilir ve anlamlı etkinlikler.</li><li>Olumsuz otomatik düşüncelerin fark edilmesine yardım.</li><li>Antidepresan başlangıcında ve doz değişikliklerinde yakın izlem.</li></ul></div>
+   </div>
+   <p class="k">Tedavide kanıt notu</p><p>Cipriani ve arkadaşlarının (2018) ağ meta-analizinde incelenen 21 antidepresanın tümü erişkin majör depresyonun akut tedavisinde plasebodan daha etkili bulundu. NICE NG222 daha ağır depresyonda bireysel bilişsel davranışçı terapi ile antidepresan kombinasyonunu birinci basamak seçenekler arasında sayar. Antidepresan başlanan 18–25 yaş arası kişilerin ve intihar riski taşıyanların ilk hafta içinde görülmesini önerir.</p>
+   <cite>APA (2022), Cipriani ve ark. (2018), NICE (2022a)</cite>
+  </div></details>
+
+  <details class="d" data-t="Anksiyete bozuklukları yaygın anksiyete panik"><summary><h3>Anksiyete bozuklukları</h3><small>ICD-11 6B00, 6B01</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Klinik özellikler</p><p>Yaygın anksiyete bozukluğunda çok sayıda konuya yayılan, kontrol edilmesi güç kaygı ve beklenti, kas gerginliği, uyku sorunları. Panik bozukluğunda yinelenen beklenmedik panik ataklar ve yeni atak kaygısı.</p></div>
+    <div><p class="k">Girişimler</p><ul><li>Sakin varlık, kısa ve net yönergeler, nefes ve topraklanma teknikleri.</li><li>Anksiyete döngüsü ve bedensel belirtiler üzerine psikoeğitim.</li><li>Kaçınma davranışlarının fark edilmesi ve aşamalı yüzleşmenin desteklenmesi.</li><li>Benzodiazepinlerin kısa süreli kullanımı, bağımlılık ve düşme riskinin izlenmesi.</li></ul></div>
+   </div>
+   <p>Bilişsel davranışçı terapi ve SSRI grubu ilaçlar tedavinin temel seçenekleridir.</p>
+  </div></details>
+
+  <details class="d" data-t="Obsesif kompulsif bozukluk OKB"><summary><h3>Obsesif-kompulsif bozukluk</h3><small>ICD-11 6B20</small></summary><div class="in">
+   <p>Yineleyici, istenmeyen düşünce, dürtü ya da imgeler (obsesyonlar) ve bunların yol açtığı sıkıntıyı azaltmaya yönelik tekrarlayıcı davranış ya da zihinsel eylemler (kompulsiyonlar). İçgörü düzeyi tanımlayıcı olarak belirtilir.</p>
+   <p class="k">Hemşirelik girişimleri</p><ul><li>Ritüelleri ani biçimde engellemek yerine zaman planı içinde kademeli azaltmayı desteklemek.</li><li>Maruz bırakma ve tepki önleme temelli terapiyle uyumlu ev ödevlerini izlemek.</li><li>Cilt bütünlüğü, beslenme ve uyku gibi ritüellere bağlı fiziksel sonuçları değerlendirmek.</li></ul>
+  </div></details>
+
+  <details class="d" data-t="Travma sonrası stres bozukluğu karmaşık TSSB"><summary><h3>TSSB ve karmaşık TSSB</h3><small>ICD-11 6B40, 6B41</small></summary><div class="in">
+   <p>TSSB'de yeniden yaşantılama, kaçınma ve süregen tehdit algısı (aşırı uyarılmışlık) öne çıkar. ICD-11'deki karmaşık TSSB, bu belirtilere ek olarak duygulanım düzenlemede güçlük, olumsuz benlik algısı ve ilişkilerde süregen güçlüklerle tanımlanır.</p>
+   <p class="k">Hemşirelik girişimleri</p><ul><li>Travma bilgili yaklaşım: güvenlik, seçenek sunma, öngörülebilirlik.</li><li>Yeniden travmatize edici uygulamalardan (gereksiz kısıtlama, ani dokunma) kaçınma.</li><li>Topraklanma ve duygu düzenleme becerileri, uyku ve kâbus yönetimi.</li><li>Travma odaklı psikoterapilere yönlendirme ve süreç boyunca destek.</li></ul>
+   <cite>WHO (2022), SAMHSA (2014), Sweeney ve ark. (2018)</cite>
+  </div></details>
+
+  <details class="d" data-t="Yeme bozuklukları anoreksiya bulimiya tıkınırcasına"><summary><h3>Yeme bozuklukları</h3><small>ICD-11 6B80, 6B81, 6B82</small></summary><div class="in">
+   <p>Anoreksiya nervoza, bulimiya nervoza ve tıkınırcasına yeme bozukluğu. Anoreksiya nervoza psikiyatrik bozukluklar içinde mortalitesi en yüksek tablolardan biridir ve tıbbi izlem bakımın ayrılmaz parçasıdır.</p>
+   <div class="cols">
+    <div><p class="k">Değerlendirme odağı</p><p>Vital bulgular, ortostatik değişiklikler, elektrolitler (özellikle fosfat, potasyum, magnezyum), EKG, kusma ve laksatif kullanımı, kendine zarar verme riski.</p></div>
+    <div><p class="k">Girişimler</p><ul><li>Beslenmeye yeniden başlarken yeniden beslenme sendromu açısından elektrolit izlemi.</li><li>Güç mücadelesinden kaçınan, tutarlı ve empatik ekip yaklaşımı.</li><li>Öğün sonrası destekleyici gözlem ve duygusal destek.</li><li>Ergenlerde aile temelli tedaviye katılım.</li></ul></div>
+   </div>
+  </div></details>
+
+  <details class="d" data-t="Madde kullanım bozuklukları alkol yoksunluğu"><summary><h3>Madde kullanım bozuklukları ve alkol yoksunluğu</h3><small>ICD-11 6C40 ve ilgili</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Alkol yoksunluğu</p><p>Belirtiler genellikle son içimden 6–24 saat sonra başlar. Tremor, terleme, taşikardi, bulantı, anksiyete, uykusuzluk ve nöbetler görülebilir. Deliryum tremens yaşamı tehdit eden bir tablodur. CIWA-Ar ölçeği yoksunluk şiddetini derecelendirmek için geliştirilmiştir (Sullivan ve ark., 1989).</p>
+    <p class="k">Wernicke ensefalopatisinin önlenmesi</p><p>Riskli hastada glukoz içeren sıvılardan önce tiamin verilmesi önerilir.</p></div>
+    <div><p class="k">Hemşirelik girişimleri</p><ul><li>Düzenli yoksunluk ölçümü, vital bulgular, sıvı ve elektrolit izlemi.</li><li>Nöbet önlemleri, düşme önleme, sakin ve aydınlık ortam.</li><li>Motivasyonel görüşme ve değişim evresine uygun girişim.</li><li>Aileye destek, akran destek gruplarına ve rehabilitasyona yönlendirme.</li></ul></div>
+   </div>
+   <cite>Sullivan ve ark. (1989), Prochaska ve DiClemente (1983), Miller ve Rollnick (2013)</cite>
+  </div></details>
+
+  <details class="d" data-t="Deliryum ve demans nörobilişsel bozukluklar"><summary><h3>Deliryum ve demans</h3><small>ICD-11 6D70, 6D80</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Deliryum</p><p>Akut başlangıçlı ve gün içinde dalgalanan dikkat ve farkındalık bozukluğu, bilişsel değişiklik. Altta yatan tıbbi bir neden vardır. Confusion Assessment Method (CAM) hemşirelerin de kullanabileceği bir tarama aracıdır (Inouye ve ark., 1990).</p><ul><li>Nedenin araştırılması için ekiple iş birliği (enfeksiyon, ilaç, sıvı-elektrolit, yoksunluk).</li><li>Yönelimi destekleyen ortam: saat, takvim, gözlük ve işitme cihazı, gündüz ışığı, uyku düzeni.</li><li>Aileyi bakıma katmak.</li></ul></div>
+    <div><p class="k">Demans</p><p>Bellek ve diğer bilişsel alanlarda günlük yaşamı etkileyen ilerleyici gerileme.</p><ul><li>Kişi merkezli bakım, yaşam öyküsünün bakımda kullanılması.</li><li>Davranışsal ve psikolojik belirtilerde önce farmakolojik olmayan girişimler.</li><li>Antipsikotik kullanımında inme ve mortalite riskinin ekiple birlikte değerlendirilmesi.</li><li>Bakım veren yükünün değerlendirilmesi.</li></ul></div>
+   </div>
+   <cite>Inouye ve ark. (1990), WHO (2022)</cite>
+  </div></details>
+
+  <details class="d" data-t="Kişilik bozuklukları sınırda kişilik"><summary><h3>Kişilik bozuklukları</h3><small>ICD-11 6D10</small></summary><div class="in">
+   <p>ICD-11 kişilik bozukluğunu hafif, orta ve ağır olarak derecelendirir, belirgin özellik alanları ve sınırda örüntü tanımlayıcısıyla betimler. DSM-5-TR kategorik sınıflamayı sürdürür, alternatif boyutsal modeli III. bölümde sunar.</p>
+   <p class="k">Sınırda örüntüde hemşirelik girişimleri</p><ul><li>Tutarlı, öngörülebilir ve açıkça tartışılmış sınırlar, ekip içinde ortak dil.</li><li>Bölme (splitting) dinamiğini fark etmek, ekip toplantılarında ele almak.</li><li>Duyguyu geçerli kılma ile değişimi destekleme arasında denge.</li><li>Kendine zarar verme sonrası yargılamayan ve fiziksel bakımı aksatmayan yaklaşım.</li><li>DBT becerilerinin (duygu düzenleme, sıkıntıya dayanma) günlük bakıma taşınması.</li></ul>
+   <cite>WHO (2022), APA (2022), Linehan (1993)</cite>
+  </div></details>
+
+  <details class="d" data-t="Nörogelişimsel bozukluklar DEHB otizm"><summary><h3>Nörogelişimsel bozukluklar</h3><small>ICD-11 6A02, 6A05</small></summary><div class="in">
+   <p>Otizm spektrum bozukluğu ve dikkat eksikliği hiperaktivite bozukluğu yaşam boyu süren gereksinimlerle ilişkilidir. Hemşirelik bakımında duyusal duyarlılıklara uyarlanmış ortam, öngörülebilir rutin, görsel destekler, aile ile ortak hedefler ve psikostimülan kullanımında iştah, uyku, büyüme ve kardiyovasküler izlem öne çıkar.</p>
+  </div></details>
+ </div></div>
+</section>
+
+<!-- TEDAVİ -->
+<section class="view" id="v-tedavi" data-n="Tedavi süreçleri" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Tedavi süreçleri</h2>
+  <p class="lead">Psikiyatri hemşiresi ilaç tedavisinin güvenli yürütülmesinden, psikososyal girişimlerin günlük bakıma taşınmasından ve terapötik ortamın korunmasından sorumludur.</p>
+
+  <h3>Psikofarmakoloji: hemşirelik izlemi</h3>
+  <details class="d" data-t="Antipsikotikler ekstrapiramidal yan etkiler NMS metabolik"><summary><h3>Antipsikotikler</h3><small>EPS, NMS, metabolik izlem</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Ekstrapiramidal yan etkiler</p><ul><li><b>Akut distoni:</b> İlk günlerde, ani kas kasılmaları, okülojirik kriz.</li><li><b>Akatizi:</b> İç huzursuzluk ve yerinde duramama, ajitasyonla karışabilir.</li><li><b>Parkinsonizm:</b> Bradikinezi, rijidite, tremor.</li><li><b>Tardif diskinezi:</b> Uzun süreli kullanımda istemsiz oro-fasiyal hareketler, AIMS ile düzenli tarama.</li></ul>
+    <p class="k">Nöroleptik malign sendrom</p><p>Ateş, kas rijiditesi, otonomik dengesizlik ve bilinç değişikliği. CK yükselebilir. Tıbbi acil durumdur, ilaç kesilir ve hekime hemen bildirilir.</p></div>
+    <div><p class="k">Metabolik izlem</p><p>ADA ve APA uzlaşı raporu (2004): başlangıçta kişisel ve ailesel öykü, kilo ve beden kütle indeksi, bel çevresi, kan basıncı, açlık glukozu ve lipit profili. Kilo 4., 8. ve 12. haftalarda, sonra üç ayda bir. Kan basıncı ve açlık glukozu 12. haftada ve sonra yılda bir. Lipitler 12. haftada.</p>
+    <p class="k">Klozapin</p><ul><li>Nötropeni ve agranülositoz riski nedeniyle protokole göre düzenli nötrofil sayımı.</li><li>İlk haftalarda miyokardit belirtileri (taşikardi, ateş, göğüs ağrısı).</li><li>Ağır kabızlık ve ileus, hipersalivasyon, nöbet eşiğinde düşme.</li><li>Sigarayı bırakma kan düzeyini yükseltebilir, değişiklik ekibe bildirilir.</li></ul>
+    <p class="k">Uzun etkili enjeksiyonlar</p><p>Enjeksiyon tekniği, uygulama yeri rotasyonu, randevu takibi ve kişinin tercihlerinin kayda geçirilmesi.</p></div>
+   </div>
+   <cite>ADA ve ark. (2004), Huhn ve ark. (2019), NICE (2014a)</cite>
+  </div></details>
+
+  <details class="d" data-t="Antidepresanlar SSRI serotonin sendromu"><summary><h3>Antidepresanlar</h3><small>SSRI, SNRI, TSA, MAOİ</small></summary><div class="in">
+   <ul>
+    <li>Klinik yanıt genellikle birkaç haftada belirginleşir, bu süreç önceden anlatılır.</li>
+    <li>Başlangıçta ve doz değişikliklerinde intihar düşünceleri ve ajitasyon izlenir, özellikle genç erişkinlerde.</li>
+    <li><b>Serotonin sendromu:</b> Ajitasyon, hipertermi, terleme, taşikardi, klonus ve hiperrefleksi. Serotonerjik ilaç kombinasyonlarında dikkat.</li>
+    <li><b>Kesilme belirtileri:</b> Baş dönmesi, duyusal değişiklikler, irritabilite. İlaç planlı biçimde azaltılır.</li>
+    <li>Yaşlılarda hiponatremi ve düşme riski, SSRI ile antikoagülan kullananlarda kanama riski.</li>
+    <li>MAOİ kullananlarda tiramin içeren besinler ve ilaç etkileşimleri.</li>
+    <li>Trisiklik antidepresanlarda aşırı dozda kardiyotoksisite.</li>
+   </ul>
+   <cite>Cipriani ve ark. (2018), NICE (2022a)</cite>
+  </div></details>
+
+  <details class="d" data-t="Duygudurum düzenleyiciler lityum valproat lamotrijin karbamazepin"><summary><h3>Duygudurum düzenleyiciler</h3><small>Lityum, valproat, lamotrijin, karbamazepin</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Lityum</p><ul><li>Terapötik aralığı dardır. NICE CG185 idame tedavisinde serum düzeyinin çoğu kişide 0,6–0,8 mmol/L hedeflenmesini önerir.</li><li>Kan örneği son dozdan yaklaşık 12 saat sonra alınır.</li><li>Böbrek ve tiroid işlevi, kalsiyum ve kilo düzenli izlenir.</li><li>Dehidratasyon, ishal, kusma, aşırı terleme ile NSAİİ, ACE inhibitörü ve tiyazid diüretik kullanımı düzeyi yükseltebilir.</li><li><b>Toksisite belirtileri:</b> Kaba tremor, kusma, ishal, ataksi, dizartri, konfüzyon. Şüphede doz bekletilir ve hekime hemen bildirilir.</li></ul></div>
+    <div><p class="k">Valproat</p><p>Teratojenite ve nörogelişimsel risk, karaciğer işlevi, pankreatit, trombositopeni. Doğurganlık çağındaki kadınlarda önerilmez.</p>
+    <p class="k">Lamotrijin</p><p>Ciddi döküntü ve Stevens-Johnson sendromu riski, yavaş doz titrasyonu, döküntü görülürse hemen bildirim.</p>
+    <p class="k">Karbamazepin</p><p>Enzim indüksiyonuna bağlı etkileşimler (hormonal kontraseptifler dahil), hiponatremi, kan tablosu değişiklikleri, ciddi deri reaksiyonları.</p></div>
+   </div>
+   <cite>NICE (2014b)</cite>
+  </div></details>
+
+  <details class="d" data-t="Benzodiazepinler anksiyolitik"><summary><h3>Benzodiazepinler</h3><small>Kısa süreli kullanım</small></summary><div class="in">
+   <p>Kısa süreli kullanım ilkesi, tolerans ve bağımlılık riski, alkol ve opioidlerle birlikte solunum depresyonu, yaşlılarda sedasyon, konfüzyon ve düşme. Uzun süreli kullanımda ilaç kademeli azaltılır. Alkol yoksunluğunda protokole göre kullanılır.</p>
+  </div></details>
+
+  <details class="d" data-t="Elektrokonvülsif tedavi EKT hemşirelik bakımı"><summary><h3>Elektrokonvülsif tedavi</h3><small>Öncesi, sırası, sonrası</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Öncesi</p><ul><li>Bilgilendirilmiş onamın alındığının doğrulanması, kişinin sorularının yanıtlanması.</li><li>Açlık süresi, vital bulgular, ilaçların gözden geçirilmesi.</li><li>Takı, protez ve ojenin çıkarılması, mesanenin boşaltılması.</li></ul></div>
+    <div><p class="k">Sonrası</p><ul><li>Hava yolu, vital bulgular ve bilinç düzeyinin izlenmesi.</li><li>Geçici konfüzyon, baş ağrısı ve bellek yakınmalarında yönelimi destekleme.</li><li>Düşme önlemleri, tam uyanıklık sonrasında beslenme.</li></ul></div>
+   </div>
+  </div></details>
+
+  <h3>Psikososyal girişimler</h3>
+  <div class="grid">
+   <div class="c" data-t="Psikoeğitim aile"><h3>Psikoeğitim</h3><p>Hastalık, tedavi, erken uyarı işaretleri ve kriz planı üzerine kişi ve aileyle yürütülen yapılandırılmış eğitim. Aile müdahaleleri şizofrenide yinelemeyi azaltan kanıta dayalı girişimler arasındadır (NICE, 2014a).</p></div>
+   <div class="c" data-t="Bilişsel davranışçı yaklaşım"><h3>Bilişsel davranışçı yaklaşım</h3><p>Düşünce, duygu ve davranış ilişkisini görünür kılan teknikler: düşünce kaydı, davranışsal aktivasyon, aşamalı maruz bırakma, sorun çözme.</p></div>
+   <div class="c" data-t="Motivasyonel görüşme teknikleri"><h3>Motivasyonel görüşme</h3><p>Açık uçlu soru, onaylama, yansıtma ve özetleme ile kişinin değişime ilişkin kendi sözlerini güçlendirme (Miller ve Rollnick, 2013).</p></div>
+   <div class="c" data-t="Terapötik ortam milieu"><h3>Terapötik ortam</h3><p>Servisin fiziksel düzeni, gün yapısı, grup etkinlikleri ve ortak kurallar tedavinin parçasıdır. Hemşire ortamın düzenleyicisi ve koruyucusudur.</p></div>
+   <div class="c" data-t="Kriz müdahalesi"><h3>Kriz müdahalesi</h3><p>Güvenliği sağlama, krizi tetikleyen olayı ve algıyı anlama, baş etme kaynaklarını harekete geçirme, kısa vadeli plan ve izlem.</p></div>
+   <div class="c" data-t="Grup çalışmaları sosyal beceri"><h3>Grup çalışmaları</h3><p>Psikoeğitim, sosyal beceri, ilaç yönetimi, sanat ve hareket grupları. Kişilerarası öğrenme ve aidiyet duygusunu destekler.</p></div>
+  </div>
+
+  <h3>De-eskalasyon ve zorlayıcı uygulamaların azaltılması</h3>
+  <div class="steps">
+   <div data-t="De-eskalasyon güvenli mesafe"><b>Güvenli konum</b>Çıkış yolunu açık bırak, güvenli mesafe, açık beden duruşu, tek bir kişi konuşsun.</div>
+   <div data-t="De-eskalasyon sakin ses"><b>Sakin ses</b>Adıyla hitap, yavaş ve alçak ton, kısa cümleler.</div>
+   <div data-t="De-eskalasyon dinleme"><b>Dinleme</b>Duyguyu adlandır, gereksinimi sor, haklı olduğu noktayı kabul et.</div>
+   <div data-t="De-eskalasyon seçenek sunma"><b>Seçenek sunma</b>Gerçekçi seçenekler ve zaman tanı, gönüllü PRN ilaç önerisi.</div>
+   <div data-t="De-eskalasyon olay sonrası değerlendirme"><b>Olay sonrası</b>Kişi ve ekiple ayrı ayrı olay sonrası değerlendirme ve kayıt.</div>
+  </div>
+  <div class="grid">
+   <div class="c" data-t="Altı temel strateji Huckshorn izolasyon kısıtlama"><h3>Altı temel strateji</h3><ol><li>Örgütsel değişime liderlik</li><li>Uygulamayı yönlendirmek için veri kullanımı</li><li>İş gücünün geliştirilmesi</li><li>Önleme araçlarının kullanımı</li><li>Hizmet kullanıcısı ve akran rolleri</li><li>Olay sonrası değerlendirme teknikleri</li></ol><cite>Huckshorn (2004)</cite></div>
+   <div class="c" data-t="Safewards on girişim"><h3>Safewards'ın on girişimi</h3><p>Karşılıklı beklentilerin netleştirilmesi, yumuşak sözcükler, sakinleştirerek konuşma, olumlu sözler, kötü haberin etkisini azaltma, birbirini tanıma, karşılıklı yardım toplantısı, sakinleşme yöntemleri, güven verme ve taburculuk mesajları.</p><cite>Bowers (2014)</cite></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- ROLLER -->
+<section class="view" id="v-roller" data-n="Roller" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Psikiyatri hemşiresinin rolleri</h2>
+  <p class="lead">ANA, APNA ve ISPN'nin 2022 baskısı psikiyatri ve ruh sağlığı hemşireliğini temel düzey (lisans eğitimli hemşire) ve ileri uygulama düzeyi (lisansüstü eğitimli uzman ve ileri uygulama hemşiresi) olarak tanımlar. Türkiye'de lisansüstü eğitimi tamamlayan hemşirelere 2007'den bu yana uzman hemşire unvanı tanınmaktadır.</p>
+  <div class="grid">
+   <div class="c" data-t="Bakım verici rolü"><h3>Bakım verici</h3><p>Değerlendirme, hemşirelik tanısı, bakım planı, ilaç yönetimi ve terapötik ilişki.</p></div>
+   <div class="c" data-t="Eğitici rolü psikoeğitim"><h3>Eğitici</h3><p>Kişi, aile ve topluma yönelik psikoeğitim, sağlıklı yaşam ve fiziksel sağlık eğitimi.</p></div>
+   <div class="c" data-t="Danışman rolü"><h3>Danışman</h3><p>Bireysel ve grup görüşmeleri, kriz anında destek, sorun çözme.</p></div>
+   <div class="c" data-t="Savunucu rolü hak"><h3>Savunucu</h3><p>Kişinin haklarını, tercihlerini ve onurunu koruma, zorlayıcı uygulamaların azaltılmasına katkı.</p></div>
+   <div class="c" data-t="Vaka yöneticisi koordinasyon"><h3>Vaka yöneticisi</h3><p>Hastane ile toplum arasında sürekliliği sağlayan koordinasyon ve taburculuk planlaması.</p></div>
+   <div class="c" data-t="Konsültasyon liyezon psikiyatri hemşireliği"><h3>Konsültasyon-liyezon</h3><p>Genel hastane servislerinde ruhsal gereksinimlerin değerlendirilmesi, ekibe danışmanlık ve eğitim.</p></div>
+   <div class="c" data-t="Araştırmacı kanıta dayalı uygulama"><h3>Araştırmacı</h3><p>Kanıtı üretme, değerlendirme ve uygulamaya aktarma, kalite iyileştirme çalışmaları.</p></div>
+   <div class="c" data-t="Lider yönetici"><h3>Lider ve yönetici</h3><p>Ekip kültürünü şekillendirme, klinik süpervizyon, politika geliştirme.</p></div>
+  </div>
+  <h3>Çalışma alanları</h3>
+  <p><span class="pill">Akut yatan servis</span><span class="pill">Çocuk ve ergen psikiyatrisi</span><span class="pill">Adli psikiyatri</span><span class="pill">Bağımlılık tedavi merkezleri</span><span class="pill">Toplum ruh sağlığı merkezleri</span><span class="pill">Konsültasyon-liyezon</span><span class="pill">Geriatrik psikiyatri</span><span class="pill">Kriz ve acil hizmetler</span><span class="pill">Okul ve iş yeri ruh sağlığı</span><span class="pill">Akademi ve araştırma</span></p>
+  <h3>Türkiye'de yasal çerçeve</h3>
+  <p>25 Nisan 2007'de kabul edilen Hemşirelik Kanunu değişikliği uzman hemşire unvanını tanımladı. 8 Mart 2010'da yayımlanan Hemşirelik Yönetmeliği psikiyatri hemşiresinin rollerini içermiyordu. 19 Nisan 2011'de yapılan değişiklikle bu roller yönetmeliğe eklendi (Özbaş ve Buzlu, 2011).</p>
+  <cite>ANA, APNA ve ISPN (2022), Özbaş ve Buzlu (2011)</cite>
+ </div></div>
+</section>
+
+<!-- GÜNCEL -->
+<section class="view" id="v-guncel" data-n="Güncel yaklaşımlar" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Güncel yaklaşımlar</h2>
+  <p class="lead">Son otuz yılda psikiyatri hemşireliği belirti kontrolüne odaklanan bakımdan kişinin anlam, haklar ve toplumsal katılım ekseninde tanımladığı iyileşmeye doğru genişledi.</p>
+
+  <details class="d" open data-t="İyileşme odaklı bakım CHIME"><summary><h3>İyileşme odaklı bakım</h3><small>Anthony 1993, Leamy 2011</small></summary><div class="in">
+   <p>Anthony (1993) iyileşmeyi, hastalığın sınırlılıkları içinde bile doyurucu, umutlu ve katkı sunan bir yaşam sürmeye yönelik derin kişisel bir değişim süreci olarak tanımladı. Leamy ve arkadaşlarının (2011) sistematik derlemesi kişisel iyileşmeyi beş süreçte topladı:</p>
+   <div class="steps">
+    <div data-t="Bağlantılılık"><b>Bağlantılılık</b>Akran desteği, ilişkiler, toplumun parçası olma.</div>
+    <div data-t="Umut ve iyimserlik"><b>Umut ve iyimserlik</b>İyileşmenin mümkün olduğuna inanma, hayaller.</div>
+    <div data-t="Kimlik"><b>Kimlik</b>Hastalığın ötesinde olumlu bir benlik algısı, damganın aşılması.</div>
+    <div data-t="Yaşamda anlam"><b>Anlam</b>Ruhsal deneyimin, rollerin ve hedeflerin anlamlandırılması.</div>
+    <div data-t="Güçlenme"><b>Güçlenme</b>Kişisel sorumluluk, kontrol ve güçlü yönlere odaklanma.</div>
+   </div>
+   <p class="k">Hemşirelik uygulamasına yansıması</p><p>Kişinin kendi hedeflerini kayda geçirmek, paylaşılan karar vermeyi desteklemek, akran destek çalışanlarıyla iş birliği yapmak, umut veren dil kullanmak.</p>
+  </div></details>
+
+  <details class="d" data-t="Travma bilgili bakım SAMHSA 4R ilkeler"><summary><h3>Travma bilgili bakım</h3><small>SAMHSA 2014, Sweeney 2018</small></summary><div class="in">
+   <p>Travma bilgili yaklaşım, “Senin neyin var?” sorusundan “Sana ne oldu?” sorusuna geçişi temsil eder (Sweeney ve ark., 2018). SAMHSA (2014) böyle bir hizmeti 4R ile tanımlar: travmanın yaygınlığını fark eder (realize), belirtilerini tanır (recognize), bilgiyi politika ve uygulamaya yansıtarak yanıt verir (respond) ve yeniden travmatizasyona aktif olarak direnir (resist).</p>
+   <p class="k">Altı ilke</p>
+   <ol><li>Güvenlik</li><li>Güvenilirlik ve şeffaflık</li><li>Akran desteği</li><li>İş birliği ve karşılıklılık</li><li>Güçlendirme, ses ve seçim</li><li>Kültürel, tarihsel ve toplumsal cinsiyete ilişkin konular</li></ol>
+   <p>Kısıtlama ve izolasyon hem hizmet kullanıcısı hem personel için travmatik olabilir. Bu nedenle travma bilgili bakım zorlayıcı uygulamaların azaltılmasıyla birlikte ele alınır.</p>
+  </div></details>
+
+  <details class="d" data-t="Safewards çatışma ve kısıtlama azaltma"><summary><h3>Safewards</h3><small>Bowers 2014, 2015</small></summary><div class="in">
+   <p>Safewards modeli, serviste çatışma (saldırganlık, kendine zarar verme, kaçma gibi olaylar) ile kısıtlayıcı uygulamalar (izolasyon, fiziksel kısıtlama, hızlı sakinleştirme, yakın gözlem) arasındaki ilişkiyi açıklar ve personelin bu döngüdeki etkisini öne çıkarır (Bowers, 2014).</p>
+   <p>31 serviste yürütülen küme randomize kontrollü çalışmada on girişim, kontrol koşuluna göre çatışma olaylarını yaklaşık %15, kısıtlayıcı uygulamaları yaklaşık %23 oranında azalttı (Bowers ve ark., 2015, düzeltilmiş değerler).</p>
+  </div></details>
+
+  <details class="d" data-t="Hak temelli bakım DSÖ toplum ruh sağlığı"><summary><h3>Hak temelli ve toplum temelli hizmetler</h3><small>WHO 2021</small></summary><div class="in">
+   <p>Dünya Sağlık Örgütü'nün 2021 rehberi kişi merkezli, iyileşme odaklı ve insan haklarına dayalı toplum ruh sağlığı hizmetlerini örnek uygulamalarla tanımlar. Zorlayıcı uygulamaların sona erdirilmesi, yasal ehliyete saygı, katılım ve toplumsal kapsayıcılık temel ilkelerdir. Türkiye'deki toplum ruh sağlığı merkezleri bu dönüşümün yerel karşılıklarından biridir.</p>
+  </div></details>
+
+  <details class="d" data-t="Fiziksel sağlığın korunması Lancet Psychiatry Commission"><summary><h3>Fiziksel sağlığın korunması</h3><small>Firth 2019</small></summary><div class="in">
+   <p>Lancet Psychiatry Komisyonu, ağır ruhsal hastalığı olan kişilerde kardiyometabolik hastalık, sigara kullanımı ve erken ölüm yükünün belirgin biçimde yüksek olduğunu, bu farkın büyük kısmının önlenebilir nedenlerden kaynaklandığını vurgular (Firth ve ark., 2019). Hemşirelik uygulamasında düzenli fiziksel sağlık taraması, sigara bırakma desteği, fiziksel etkinlik, beslenme danışmanlığı ve antipsikotiklerin metabolik izlemi bu yaklaşımın parçasıdır.</p>
+  </div></details>
+
+  <details class="d" data-t="Dijital ruh sağlığı uygulamalar teleruh sağlığı"><summary><h3>Dijital ruh sağlığı</h3><small>Torous 2021</small></summary><div class="in">
+   <p>Akıllı telefon uygulamaları, tele-ruh sağlığı, sanal gerçeklik ve sohbet robotları hizmete erişimi genişletiyor. Torous ve arkadaşları (2021) kanıtın alan alan değiştiğini, kullanıcı katılımının sürdürülmesinin önemli bir sorun olduğunu ve uygulamaların klinik bakımla bütünleştirildiğinde daha yararlı olduğunu belirtir. Hemşire, dijital araçların seçiminde, gizlilik ve veri güvenliği konusunda kişiye rehberlik eder.</p>
+  </div></details>
+
+  <details class="d" data-t="Kanıta dayalı uygulama paylaşılan karar verme akran desteği"><summary><h3>Kanıta dayalı uygulama ve paylaşılan karar verme</h3><small>Bütünleştirici bakış</small></summary><div class="in">
+   <p>Kanıta dayalı uygulama, en iyi araştırma kanıtını klinik uzmanlık ve kişinin değer ve tercihleriyle birleştirir. Paylaşılan karar verme, ilaç seçiminden taburculuk planına kadar seçeneklerin, yararların ve risklerin kişiyle birlikte tartışılmasını gerektirir. Akran destek çalışanları iyileşme deneyimini ekibe taşıyarak bu süreci güçlendirir.</p>
+  </div></details>
+ </div></div>
+</section>
+
+<!-- OYUNLAR -->
+<section class="view" id="v-oyunlar" data-n="Oyunlar" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Öğretici oyunlar</h2>
+  <p class="lead">Kılavuzdaki bilgileri pekiştirmek için dört etkinlik. Sorular ve vakalar kılavuz içeriğine ve kaynaklara dayanır.</p>
+  <div class="tabs" role="tablist">
+   <button role="tab" id="t-quiz" aria-selected="true" data-g="quiz">Bilgi yarışması</button>
+   <button role="tab" id="t-match" aria-selected="false" data-g="match">Eşleştirme</button>
+   <button role="tab" id="t-case" aria-selected="false" data-g="case">Vaka çalışması</button>
+   <button role="tab" id="t-card" aria-selected="false" data-g="card">Kavram kartları</button>
+  </div>
+  <div class="game" id="g-quiz"></div>
+  <div class="game" id="g-match" hidden></div>
+  <div class="game" id="g-case" hidden></div>
+  <div class="game" id="g-card" hidden></div>
+ </div></div>
+</section>
+
+<!-- KAYNAKLAR -->
+<section class="view" id="v-kaynaklar" data-n="Kaynaklar" hidden>
+ <div class="band"><div class="wrap">
+  <h2>Kaynaklar</h2>
+  <p class="lead">Her kaynağın yazarı, yılı, yayın bilgisi ve bağlantısı PubMed, OpenAlex ya da yayıncı sayfası üzerinden doğrulanmıştır. Ders kitapları için katalog kaydı verilmiştir.</p>
+  <ol class="refs">
+   <li data-t="American Diabetes Association 2004 consensus antipsychotic">American Diabetes Association, American Psychiatric Association, American Association of Clinical Endocrinologists ve North American Association for the Study of Obesity. (2004). Consensus development conference on antipsychotic drugs and obesity and diabetes. <i>Diabetes Care, 27</i>(2), 596–601. <a href="https://doi.org/10.2337/diacare.27.2.596">https://doi.org/10.2337/diacare.27.2.596</a></li>
+   <li data-t="ANA APNA ISPN 2022 scope standards">American Nurses Association, American Psychiatric Nurses Association ve International Society of Psychiatric-Mental Health Nurses. (2022). <i>Psychiatric-mental health nursing: Scope and standards of practice</i> (2022 baskısı). <a href="https://www.apna.org/news/scope-standards-of-psychiatric-mental-health-nursing/">https://www.apna.org/news/scope-standards-of-psychiatric-mental-health-nursing/</a></li>
+   <li data-t="American Psychiatric Association 2022 DSM-5-TR">American Psychiatric Association. (2022). <i>Diagnostic and statistical manual of mental disorders</i> (5. baskı, metin revizyonu). <a href="https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm">https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm</a></li>
+   <li data-t="Anthony 1993 recovery">Anthony, W. A. (1993). Recovery from mental illness: The guiding vision of the mental health service system in the 1990s. <i>Psychosocial Rehabilitation Journal, 16</i>(4), 11–23. <a href="https://doi.org/10.1037/h0095655">https://doi.org/10.1037/h0095655</a></li>
+   <li data-t="Barker 2001 Tidal Model">Barker, P. (2001). The Tidal Model: Developing an empowering, person-centred approach to recovery within psychiatric and mental health nursing. <i>Journal of Psychiatric and Mental Health Nursing, 8</i>(3), 233–240. <a href="https://doi.org/10.1046/j.1365-2850.2001.00391.x">https://doi.org/10.1046/j.1365-2850.2001.00391.x</a></li>
+   <li data-t="Barker Buchanan-Barker 2005 Tidal Model kitap">Barker, P. ve Buchanan-Barker, P. (2005). <i>The Tidal Model: A guide for mental health professionals</i>. Brunner-Routledge. <a href="https://doi.org/10.4324/9780203340172">https://doi.org/10.4324/9780203340172</a></li>
+   <li data-t="Bowers 2014 Safewards model">Bowers, L. (2014). Safewards: A new model of conflict and containment on psychiatric wards. <i>Journal of Psychiatric and Mental Health Nursing, 21</i>(6), 499–508. <a href="https://doi.org/10.1111/jpm.12129">https://doi.org/10.1111/jpm.12129</a></li>
+   <li data-t="Bowers 2015 Safewards cluster randomised controlled trial">Bowers, L., James, K., Quirk, A., Simpson, A., SUGAR, Stewart, D. ve Hodsoll, J. (2015). Reducing conflict and containment rates on acute psychiatric wards: The Safewards cluster randomised controlled trial. <i>International Journal of Nursing Studies, 52</i>(9), 1412–1422. <a href="https://doi.org/10.1016/j.ijnurstu.2015.05.001">https://doi.org/10.1016/j.ijnurstu.2015.05.001</a></li>
+   <li data-t="Cipriani 2018 antidepressants network meta-analysis">Cipriani, A., Furukawa, T. A., Salanti, G., Chaimani, A., Atkinson, L. Z., Ogawa, Y. ve ark. (2018). Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: A systematic review and network meta-analysis. <i>The Lancet, 391</i>(10128), 1357–1366. <a href="https://doi.org/10.1016/S0140-6736(17)32802-7">https://doi.org/10.1016/S0140-6736(17)32802-7</a></li>
+   <li data-t="Firth 2019 Lancet Psychiatry Commission physical health">Firth, J., Siddiqi, N., Koyanagi, A., Siskind, D., Rosenbaum, S. ve ark. (2019). The Lancet Psychiatry Commission: A blueprint for protecting physical health in people with mental illness. <i>The Lancet Psychiatry, 6</i>(8), 675–712. <a href="https://doi.org/10.1016/S2215-0366(19)30132-4">https://doi.org/10.1016/S2215-0366(19)30132-4</a></li>
+   <li data-t="Herdman Kamitsuru Lopes 2024 NANDA-I">Herdman, T. H., Kamitsuru, S. ve Lopes, C. T. (Ed.). (2024). <i>NANDA International nursing diagnoses: Definitions and classification 2024–2026</i> (13. baskı). Thieme. <a href="https://shop.thieme.de/en/NANDA-I-International-Nursing-Diagnoses/9781684206018">https://shop.thieme.de/en/NANDA-I-International-Nursing-Diagnoses/9781684206018</a></li>
+   <li data-t="Huckshorn 2004 seclusion restraint core strategies">Huckshorn, K. A. (2004). Reducing seclusion and restraint use in mental health settings: Core strategies for prevention. <i>Journal of Psychosocial Nursing and Mental Health Services, 42</i>(9), 22–33. <a href="https://doi.org/10.3928/02793695-20040901-05">https://doi.org/10.3928/02793695-20040901-05</a></li>
+   <li data-t="Huhn 2019 antipsychotics network meta-analysis">Huhn, M., Nikolakopoulou, A., Schneider-Thoma, J., Krause, M., Samara, M. ve ark. (2019). Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: A systematic review and network meta-analysis. <i>The Lancet, 394</i>(10202), 939–951. <a href="https://doi.org/10.1016/S0140-6736(19)31135-3">https://doi.org/10.1016/S0140-6736(19)31135-3</a></li>
+   <li data-t="Inouye 1990 Confusion Assessment Method">Inouye, S. K., van Dyck, C. H., Alessi, C. A., Balkin, S., Siegal, A. P. ve Horwitz, R. I. (1990). Clarifying confusion: The Confusion Assessment Method. <i>Annals of Internal Medicine, 113</i>(12), 941–948. <a href="https://doi.org/10.7326/0003-4819-113-12-941">https://doi.org/10.7326/0003-4819-113-12-941</a></li>
+   <li data-t="Lazarus Folkman 1984 stress appraisal coping">Lazarus, R. S. ve Folkman, S. (1984). <i>Stress, appraisal, and coping</i>. Springer. <a href="https://openalex.org/W2625975570">https://openalex.org/W2625975570</a></li>
+   <li data-t="Leamy 2011 CHIME personal recovery">Leamy, M., Bird, V., Le Boutillier, C., Williams, J. ve Slade, M. (2011). Conceptual framework for personal recovery in mental health: Systematic review and narrative synthesis. <i>The British Journal of Psychiatry, 199</i>(6), 445–452. <a href="https://doi.org/10.1192/bjp.bp.110.083733">https://doi.org/10.1192/bjp.bp.110.083733</a></li>
+   <li data-t="Linehan 1993 DBT borderline">Linehan, M. M. (1993). <i>Cognitive-behavioral treatment of borderline personality disorder</i>. Guilford Press. <a href="https://openalex.org/W1637267194">https://openalex.org/W1637267194</a></li>
+   <li data-t="Miller Rollnick 2013 motivational interviewing">Miller, W. R. ve Rollnick, S. (2013). <i>Motivational interviewing: Helping people change</i> (3. baskı). Guilford Press. <a href="https://openalex.org/W3018382390">https://openalex.org/W3018382390</a></li>
+   <li data-t="NICE 2014a CG178 psychosis schizophrenia">National Institute for Health and Care Excellence. (2014a). <i>Psychosis and schizophrenia in adults: Prevention and management</i> (CG178). <a href="https://www.nice.org.uk/guidance/cg178">https://www.nice.org.uk/guidance/cg178</a></li>
+   <li data-t="NICE 2014b CG185 bipolar">National Institute for Health and Care Excellence. (2014b). <i>Bipolar disorder: Assessment and management</i> (CG185). <a href="https://www.nice.org.uk/guidance/cg185">https://www.nice.org.uk/guidance/cg185</a></li>
+   <li data-t="NICE 2022a NG222 depression">National Institute for Health and Care Excellence. (2022a). <i>Depression in adults: Treatment and management</i> (NG222). <a href="https://www.nice.org.uk/guidance/ng222">https://www.nice.org.uk/guidance/ng222</a></li>
+   <li data-t="NICE 2022b NG225 self-harm">National Institute for Health and Care Excellence. (2022b). <i>Self-harm: Assessment, management and preventing recurrence</i> (NG225). <a href="https://www.nice.org.uk/guidance/ng225">https://www.nice.org.uk/guidance/ng225</a></li>
+   <li data-t="Neuman Fawcett 2011 systems model">Neuman, B. ve Fawcett, J. (2011). <i>The Neuman systems model</i> (5. baskı). Pearson. <a href="https://openalex.org/W1487045466">https://openalex.org/W1487045466</a></li>
+   <li data-t="Orem 2001 nursing concepts of practice">Orem, D. E. (2001). <i>Nursing: Concepts of practice</i> (6. baskı). Mosby. <a href="https://search.worldcat.org/oclc/45103042">https://search.worldcat.org/oclc/45103042</a></li>
+   <li data-t="Özbaş Buzlu 2011 geçmişten günümüze psikiyatri hemşireliği">Özbaş, D. ve Buzlu, S. (2011). Geçmişten günümüze psikiyatri hemşireliği. <i>Florence Nightingale Hemşirelik Dergisi, 19</i>(3), 187–193. <a href="https://dergipark.org.tr/en/download/article-file/95082">https://dergipark.org.tr/en/download/article-file/95082</a></li>
+   <li data-t="Peplau 1952 interpersonal relations in nursing">Peplau, H. E. (1952). <i>Interpersonal relations in nursing</i>. G. P. Putnam's Sons. <a href="https://openlibrary.org/works/OL4616128W">https://openlibrary.org/works/OL4616128W</a></li>
+   <li data-t="Peplau 1997 theory of interpersonal relations">Peplau, H. E. (1997). Peplau's theory of interpersonal relations. <i>Nursing Science Quarterly, 10</i>(4), 162–167. <a href="https://doi.org/10.1177/089431849701000407">https://doi.org/10.1177/089431849701000407</a></li>
+   <li data-t="Prochaska DiClemente 1983 stages of change">Prochaska, J. O. ve DiClemente, C. C. (1983). Stages and processes of self-change of smoking: Toward an integrative model of change. <i>Journal of Consulting and Clinical Psychology, 51</i>(3), 390–395. <a href="https://doi.org/10.1037/0022-006X.51.3.390">https://doi.org/10.1037/0022-006X.51.3.390</a></li>
+   <li data-t="SAMHSA 2014 trauma-informed approach">Substance Abuse and Mental Health Services Administration. (2014). <i>SAMHSA's concept of trauma and guidance for a trauma-informed approach</i> (HHS Publication No. SMA 14-4884). <a href="https://ncsacw.acf.hhs.gov/userfiles/files/SAMHSA_Trauma.pdf">https://ncsacw.acf.hhs.gov/userfiles/files/SAMHSA_Trauma.pdf</a></li>
+   <li data-t="Stanley Brown 2012 safety planning intervention">Stanley, B. ve Brown, G. K. (2012). Safety planning intervention: A brief intervention to mitigate suicide risk. <i>Cognitive and Behavioral Practice, 19</i>(2), 256–264. <a href="https://doi.org/10.1016/j.cbpra.2011.01.001">https://doi.org/10.1016/j.cbpra.2011.01.001</a></li>
+   <li data-t="Sullivan 1989 CIWA-Ar">Sullivan, J. T., Sykora, K., Schneiderman, J., Naranjo, C. A. ve Sellers, E. M. (1989). Assessment of alcohol withdrawal: The revised Clinical Institute Withdrawal Assessment for Alcohol scale (CIWA-Ar). <i>British Journal of Addiction, 84</i>(11), 1353–1357. <a href="https://doi.org/10.1111/j.1360-0443.1989.tb00737.x">https://doi.org/10.1111/j.1360-0443.1989.tb00737.x</a></li>
+   <li data-t="Sweeney 2018 trauma-informed paradigm shift">Sweeney, A., Filson, B., Kennedy, A., Collinson, L. ve Gillard, S. (2018). A paradigm shift: Relationships in trauma-informed mental health services. <i>BJPsych Advances, 24</i>(5), 319–333. <a href="https://doi.org/10.1192/bja.2018.29">https://doi.org/10.1192/bja.2018.29</a></li>
+   <li data-t="Tel Sabancıoğulları 2014 doktora tezleri">Tel, H. ve Sabancıoğulları, S. (2014). Psikiyatri hemşireliği doktora tezlerinin özellikleri. <i>Dokuz Eylül Üniversitesi Hemşirelik Fakültesi Elektronik Dergisi, 7</i>(3), 178–185. <a href="https://dergipark.org.tr/tr/pub/deuhfed/issue/46807/586971">https://dergipark.org.tr/tr/pub/deuhfed/issue/46807/586971</a></li>
+   <li data-t="Torous 2021 digital psychiatry">Torous, J., Bucci, S., Bell, I. H., Kessing, L. V., Faurholt-Jepsen, M. ve ark. (2021). The growing field of digital psychiatry: Current evidence and the future of apps, social media, chatbots, and virtual reality. <i>World Psychiatry, 20</i>(3), 318–335. <a href="https://doi.org/10.1002/wps.20883">https://doi.org/10.1002/wps.20883</a></li>
+   <li data-t="Travelbee 1971 interpersonal aspects of nursing">Travelbee, J. (1971). <i>Interpersonal aspects of nursing</i> (2. baskı). F. A. Davis. <a href="https://www.nursology.net/nurse-theories/interpersonal-aspects-of-nursing">https://www.nursology.net/nurse-theories/interpersonal-aspects-of-nursing</a></li>
+   <li data-t="WHO 2021 community mental health services guidance">World Health Organization. (2021). <i>Guidance on community mental health services: Promoting person-centred and rights-based approaches</i>. <a href="https://www.who.int/publications/i/item/9789240025707">https://www.who.int/publications/i/item/9789240025707</a></li>
+   <li data-t="WHO 2022 ICD-11">World Health Organization. (2022). <i>International classification of diseases, 11th revision (ICD-11)</i>. <a href="https://www.who.int/standards/classifications/classification-of-diseases">https://www.who.int/standards/classifications/classification-of-diseases</a></li>
+  </ol>
+ </div></div>
+</section>
+
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <p>Psikiyatri hemşireliği kılavuzu, sürüm 1.0, Aralık 2026. Eğitim amaçlıdır, klinik karar desteği yerine geçmez. Acil durumlarda Türkiye'de 112 aranır.</p>
+ </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const views=$$('section.view');
+const names=views.map(v=>v.id.slice(2));
+const links=$$('nav.sec a');
+const res=$('#sonuc'), list=$('#sonuc-liste'), q=$('#q');
+let pending=null;
+
+function show(n){
+ if(!names.includes(n)) n='ana';
+ views.forEach(v=>{v.hidden=v.id!=='v-'+n});
+ links.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+n?'page':'false'));
+ res.hidden=true;
+}
+function reveal(el){
+ let p=el;
+ while(p){ if(p.tagName==='DETAILS') p.open=true; p=p.parentElement; }
+ el.scrollIntoView({block:'center'});
+ el.classList.add('hit');
+ setTimeout(()=>el.classList.remove('hit'),2200);
+}
+function route(){
+ show(location.hash.slice(1));
+ if(pending){ const el=pending; pending=null; requestAnimationFrame(()=>reveal(el)); }
+ else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+
+/* arama */
+const norm=s=>s.toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[̀-ͯ]/g,'');
+const idx=$$('[data-t]').filter(el=>el.closest('section.view')).map(el=>({el,t:el.dataset.t,n:el.closest('section.view').dataset.n,v:el.closest('section.view').id.slice(2),x:norm(el.textContent+' '+el.dataset.t)}));
+function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function search(){
+ const raw=q.value.trim();
+ if(raw.length<2){ res.hidden=true; show(location.hash.slice(1)); return; }
+ const terms=norm(raw).split(/\s+/).filter(Boolean);
+ const hits=idx.filter(o=>terms.every(t=>o.x.includes(t))).slice(0,40);
+ views.forEach(v=>v.hidden=true);
+ res.hidden=false;
+ $('#sonuc-baslik').textContent=hits.length?('“'+raw+'” için '+hits.length+' sonuç'):('“'+raw+'” için sonuç bulunamadı');
+ list.innerHTML=hits.map((o,i)=>{
+  const txt=o.el.textContent.replace(/\s+/g,' ').trim();
+  const at=Math.max(0,norm(txt).indexOf(terms[0])-50);
+  const snip=(at>0?'…':'')+txt.slice(at,at+170)+(txt.length>at+170?'…':'');
+  return '<li><button data-i="'+i+'"><b>'+esc(o.t)+'</b><small>'+esc(o.n)+'</small><br>'+esc(snip)+'</button></li>';
+ }).join('');
+ list.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  const o=hits[+b.dataset.i];
+  q.value='';
+  if(location.hash==='#'+o.v){ show(o.v); requestAnimationFrame(()=>reveal(o.el)); }
+  else { pending=o.el; location.hash=o.v; }
+ }));
+}
+q.addEventListener('input',search);
+q.addEventListener('keydown',e=>{ if(e.key==='Escape'){ q.value=''; search(); } });
+
+/* yardımcılar */
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* sekmeler */
+$$('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+ $$('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));
+ ['quiz','match','case','card'].forEach(g=>{$('#g-'+g).hidden=g!==b.dataset.g});
+}));
+
+/* BİLGİ YARIŞMASI */
+const QS=[
+ {q:'Psikiyatri hemşireliğine ilk kuramsal çerçeveyi kazandıran ve terapötik ilişkiyi merkeze alan kuramcı kimdir?',o:['Hildegard Peplau','Dorothea Orem','Betty Neuman','Joyce Travelbee'],a:0,e:'Peplau 1952 tarihli Interpersonal Relations in Nursing ile alanın ilk kuramsal çerçevesini sundu.'},
+ {q:'Peplau\'nun modelinde kişinin sunulan hizmetlerden tam olarak yararlanmaya başladığı evre hangisidir?',o:['Yönelim','Tanımlama','Yararlanma','Çözülme'],a:2,e:'Yararlanma evresinde kişi hizmetlerden tam olarak yararlanır ve bağımsızlığı artar.'},
+ {q:'Serum lityum düzeyi için kan örneği son dozdan yaklaşık kaç saat sonra alınır?',o:['2 saat','6 saat','12 saat','24 saat'],a:2,e:'Düzey ölçümü son dozdan yaklaşık 12 saat sonra yapılır.'},
+ {q:'Aşağıdakilerden hangisi serum lityum düzeyini yükseltebilir?',o:['NSAİİ kullanımı','Bol sıvı alımı','Tuz alımında hafif artış','Düzenli fiziksel etkinlik'],a:0,e:'NSAİİ, ACE inhibitörleri, tiyazid diüretikler ve sıvı kaybı lityum düzeyini yükseltebilir.'},
+ {q:'Ateş, kas rijiditesi, otonomik dengesizlik ve bilinç değişikliği birlikte görülüyorsa öncelikle hangi tablo düşünülmelidir?',o:['Akut distoni','Akatizi','Nöroleptik malign sendrom','Tardif diskinezi'],a:2,e:'Bu dörtlü nöroleptik malign sendromu düşündürür ve tıbbi acil durumdur.'},
+ {q:'Klozapin tedavisinde düzenli kan sayımı hangi riske yöneliktir?',o:['Hiponatremi','Nötropeni ve agranülositoz','Hipotiroidi','Hiperkalemi'],a:1,e:'Klozapin nötropeni ve agranülositoz riski taşıdığından nötrofil sayımı protokole göre izlenir.'},
+ {q:'CHIME çerçevesindeki H harfi hangi iyileşme sürecini ifade eder?',o:['Umut ve iyimserlik','Sağlık okuryazarlığı','Hastaneye bağımlılık','Hızlı yanıt'],a:0,e:'CHIME: bağlantılılık, umut ve iyimserlik, kimlik, anlam ve güçlenme (Leamy ve ark., 2011).'},
+ {q:'NICE NG225\'e göre risk değerlendirme ölçekleri nasıl ele alınmalıdır?',o:['Kimin tedavi alacağını belirlemek için temel araçtır','Gelecekteki intiharı öngörmek ya da tedaviye karar vermek için kullanılmamalıdır','Yalnızca acil serviste kullanılmalıdır','Psikososyal değerlendirmenin yerine geçer'],a:1,e:'NG225 odağı kişiyle birlikte yürütülen psikososyal değerlendirmeye yöneltir.'},
+ {q:'Safewards küme randomize çalışmasında kısıtlayıcı uygulamalarda yaklaşık ne kadar azalma bulundu?',o:['%5','%23','%50','%75'],a:1,e:'Düzeltilmiş sonuçlara göre çatışmada yaklaşık %15, kısıtlayıcı uygulamalarda yaklaşık %23 azalma bulundu.'},
+ {q:'Alkol yoksunluğunun şiddetini derecelendirmek için geliştirilen ölçek hangisidir?',o:['CAM','AIMS','CIWA-Ar','PHQ-9'],a:2,e:'CIWA-Ar, Sullivan ve arkadaşlarınca (1989) alkol yoksunluğu için geliştirildi.'},
+ {q:'Alkol kullanım bozukluğu olan riskli bir hastada Wernicke ensefalopatisini önlemek için glukozdan önce ne verilmesi önerilir?',o:['Tiamin','Folik asit','Magnezyum','B12 vitamini'],a:0,e:'Tiamin glukoz içeren sıvılardan önce verilir.'},
+ {q:'Deliryumun temel özelliği hangisidir?',o:['Yavaş ilerleyen bellek kaybı','Akut başlangıçlı ve dalgalanan dikkat bozukluğu','Yalnızca görsel halüsinasyonlar','Duygudurumda yükselme'],a:1,e:'Deliryum akut başlar, gün içinde dalgalanır ve altta yatan tıbbi bir nedene bağlıdır.'},
+ {q:'SAMHSA\'nın 4R tanımında yer almayan hangisidir?',o:['Fark etme','Tanıma','Yanıt verme','Yeniden yapılandırma'],a:3,e:'4R: fark etme, tanıma, yanıt verme ve yeniden travmatizasyona direnme.'},
+ {q:'Orem\'in hemşirelik sistemlerinden hangisinde kişi öz bakımını yürütür, hemşire rehberlik eder?',o:['Tümüyle karşılayan sistem','Kısmen karşılayan sistem','Destekleyici-eğitici sistem','Koruyucu sistem'],a:2,e:'Destekleyici-eğitici sistemde hemşire eğitim ve rehberlikle kişinin öz bakımını destekler.'},
+ {q:'Motivasyonel görüşmenin dört sürecinde yer almayan hangisidir?',o:['İlişki kurma','Odaklanma','Yüzleştirme','Planlama'],a:2,e:'Dört süreç: ilişki kurma, odaklanma, açığa çıkarma ve planlama.'},
+ {q:'ICD-11\'de duygulanım düzenleme güçlüğü, olumsuz benlik algısı ve ilişki güçlükleriyle tanımlanan travma ilişkili tanı hangisidir?',o:['Akut stres tepkisi','Karmaşık TSSB','Uyum bozukluğu','Dissosiyatif amnezi'],a:1,e:'Karmaşık TSSB (6B41) ICD-11 ile tanımlandı.'},
+ {q:'Türkiye\'de Psikiyatri Hemşireleri Derneği hangi yıl kuruldu?',o:['1989','1995','2000','2007'],a:2,e:'Dernek 2000 yılında kuruldu (Özbaş ve Buzlu, 2011).'},
+ {q:'Serotonin sendromunu en çok düşündüren bulgu çifti hangisidir?',o:['Bradikardi ve hipotermi','Klonus ve hiperrefleksi','Kas güçsüzlüğü ve arefleksi','Hipotansiyon ve sedasyon'],a:1,e:'Ajitasyon, hipertermi, terleme ile birlikte klonus ve hiperrefleksi tipiktir.'},
+ {q:'Anoreksiya nervozada beslenmeye yeniden başlarken özellikle izlenmesi gereken elektrolit hangisidir?',o:['Fosfat','Kalsiyum','Klor','Bikarbonat'],a:0,e:'Yeniden beslenme sendromunda hipofosfatemi en kritik bulgulardandır, potasyum ve magnezyum da izlenir.'},
+ {q:'Gelgit (Tidal) Modeli\'nin üç alanı hangileridir?',o:['Beden, zihin, ruh','Benlik, dünya, diğerleri','Birey, aile, toplum','Geçmiş, şimdi, gelecek'],a:1,e:'Barker\'ın modeli benlik, dünya ve diğerleri alanlarıyla çalışır.'}
+];
+const QN=10;
+let qz;
+function qStart(){ qz={list:shuffle(QS).slice(0,QN),i:0,score:0,done:false}; qRender(); }
+function qRender(){
+ const box=$('#g-quiz'), best=store.get('pk-best',0);
+ if(qz.i>=qz.list.length){
+  if(qz.score>best) store.set('pk-best',qz.score);
+  box.innerHTML='<h3>Sonuç: '+qz.score+' / '+QN+'</h3><p>'+(qz.score>=8?'Çok iyi. Kavramlar ve klinik ayrıntılar yerine oturmuş görünüyor.':qz.score>=5?'İyi bir temel. Açıklamalarını okuduğun soruları ilgili bölümde tekrar gözden geçirebilirsin.':'Kılavuzdaki ilgili bölümleri okuyup yeniden denemek yararlı olur.')+'</p><p>En iyi skorun: '+Math.max(best,qz.score)+' / '+QN+'</p><button class="btn p" id="q-re">Yeniden başla</button>';
+  $('#q-re').addEventListener('click',qStart); return;
+ }
+ const it=qz.list[qz.i];
+ box.innerHTML='<div class="row" style="justify-content:space-between"><b>Soru '+(qz.i+1)+' / '+QN+'</b><span>Puan: '+qz.score+'</span></div><div class="meter"><i style="width:'+(qz.i/QN*100)+'%"></i></div><h3>'+it.q+'</h3><div class="opts">'+it.o.map((o,j)=>'<button data-j="'+j+'">'+o+'</button>').join('')+'</div><div id="q-fb"></div>';
+ box.querySelectorAll('.opts button').forEach(b=>b.addEventListener('click',()=>{
+  const j=+b.dataset.j, ok=j===it.a;
+  box.querySelectorAll('.opts button').forEach((x,k)=>{x.disabled=true; if(k===it.a) x.classList.add('ok'); else if(k===j) x.classList.add('no');});
+  if(ok) qz.score++;
+  $('#q-fb').innerHTML='<div class="fb"><b>'+(ok?'Doğru.':'Doğru yanıt: '+it.o[it.a]+'.')+'</b> '+it.e+'</div><button class="btn p" id="q-next">'+(qz.i+1<QN?'Sonraki soru':'Sonucu gör')+'</button>';
+  $('#q-next').addEventListener('click',()=>{qz.i++;qRender();});
+  $('#q-next').focus();
+ }));
+}
+qStart();
+
+/* EŞLEŞTİRME */
+const MS=[
+ {n:'Kuramcı ve kuram',p:[['Peplau','Kişilerarası ilişkiler'],['Travelbee','İnsandan insana ilişki'],['Orem','Öz bakım eksikliği'],['Neuman','Sistemler modeli'],['Barker','Gelgit (Tidal) Modeli'],['Prochaska ve DiClemente','Transteoretik model']]},
+ {n:'İlaç ve öncelikli izlem',p:[['Lityum','Serum düzeyi, böbrek ve tiroid işlevi'],['Klozapin','Nötrofil sayımı, miyokardit belirtileri'],['Valproat','Gebelik riski ve karaciğer işlevi'],['Lamotrijin','Döküntü ve yavaş titrasyon'],['İkinci kuşak antipsikotik','Kilo, bel çevresi, glukoz, lipitler'],['Benzodiazepin','Sedasyon, solunum ve düşme riski']]},
+ {n:'Araç ve amaç',p:[['CIWA-Ar','Alkol yoksunluğu şiddeti'],['CAM','Deliryum taraması'],['AIMS','Tardif diskinezi taraması'],['Güvenlik planı','İntihar riskinin yönetimi'],['CHIME','Kişisel iyileşme süreçleri'],['Safewards','Çatışma ve kısıtlamanın azaltılması']]}
+];
+let ms;
+function mStart(si){
+ const s=MS[si];
+ ms={si,sel:null,done:0,tries:0,L:shuffle(s.p.map((p,i)=>({i,t:p[0]}))),R:shuffle(s.p.map((p,i)=>({i,t:p[1]})))};
+ mRender();
+}
+function mRender(){
+ const box=$('#g-match'), s=MS[ms.si];
+ box.innerHTML='<div class="row" style="margin-bottom:12px">'+MS.map((x,i)=>'<button class="btn'+(i===ms.si?' p':'')+'" data-s="'+i+'">'+x.n+'</button>').join('')+'</div><p>Soldan bir öğe seç, ardından sağda eşini seç. Eşleşen: <b id="m-c">'+ms.done+'</b> / '+s.p.length+', deneme: <b id="m-t">'+ms.tries+'</b></p><div class="mt"><div id="m-l">'+ms.L.map(o=>'<button data-i="'+o.i+'">'+o.t+'</button>').join('')+'</div><div id="m-r">'+ms.R.map(o=>'<button data-i="'+o.i+'">'+o.t+'</button>').join('')+'</div></div><div id="m-fb"></div>';
+ box.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>mStart(+b.dataset.s)));
+ box.querySelectorAll('#m-l button').forEach(b=>b.addEventListener('click',()=>{
+  if(b.classList.contains('done')) return;
+  box.querySelectorAll('#m-l button').forEach(x=>x.classList.remove('sel'));
+  b.classList.add('sel'); ms.sel=b;
+ }));
+ box.querySelectorAll('#m-r button').forEach(b=>b.addEventListener('click',()=>{
+  if(!ms.sel||b.classList.contains('done')) return;
+  ms.tries++;
+  if(ms.sel.dataset.i===b.dataset.i){
+   ms.sel.classList.remove('sel'); ms.sel.classList.add('done'); b.classList.add('done'); ms.sel.disabled=true; b.disabled=true; ms.sel=null; ms.done++;
+  } else { b.classList.add('x'); setTimeout(()=>b.classList.remove('x'),700); }
+  $('#m-c').textContent=ms.done; $('#m-t').textContent=ms.tries;
+  if(ms.done===s.p.length) $('#m-fb').innerHTML='<div class="fb"><b>Tamamlandı.</b> '+ms.tries+' denemede tüm eşleşmeleri buldun. <button class="btn p" id="m-re">Yeniden karıştır</button></div>';
+  const re=$('#m-re'); if(re) re.addEventListener('click',()=>mStart(ms.si));
+ }));
+}
+mStart(0);
+
+/* VAKA ÇALIŞMASI */
+const CS=[
+ {n:'Emir veren sesler ve artan gerginlik',d:'Akut psikiyatri servisi, saat 22.00. Şizofreni tanısıyla yatan 28 yaşındaki bir hasta koridorda yüksek sesle konuşuyor, yumruklarını sıkmış. “Sesler kapıyı kırmamı söylüyor” diyor. Örnek vakadır.',s:[
+  {q:'İlk yaklaşımın ne olur?',o:[
+   {t:'Güvenli mesafede durur, çıkış yolunu açık bırakır, adıyla hitap ederek sakin ve yavaş bir sesle ne yaşadığını sorarım.',ok:1,f:'Güvenli konum, sakin ses ve merakla açılan konuşma de-eskalasyonun ilk adımlarıdır.'},
+   {t:'Seslerin gerçek olmadığını, kimsenin konuşmadığını açıkça söylerim.',ok:0,f:'Deneyimle tartışmak gerginliği artırabilir. Duyguya ve gereksinime yanıt vermek daha etkilidir.'},
+   {t:'Güvenlik görevlilerini çağırıp hastayı hemen izolasyon odasına aldırırım.',ok:0,f:'Kısıtlayıcı uygulamalar son çaredir. Önce daha az kısıtlayıcı yöntemler denenmelidir (Huckshorn, 2004).'},
+   {t:'Diğer hastaların önünde yüksek sesle uyarırım.',ok:0,f:'Topluluk önünde uyarı utanç ve tehdit algısı yaratarak çatışmayı tırmandırabilir.'}]},
+  {q:'Hasta “Sesler susmuyor, çok korkuyorum” diyor. Ne yaparsın?',o:[
+   {t:'Korkusunu adlandırıp kabul eder, seslerin ne söylediğini, uyma dürtüsünü ve daha önce işe yarayan baş etme yollarını sorarım.',ok:1,f:'Emir veren halüsinasyonların içeriği ve dürtü düzeyi risk değerlendirmesinin parçasıdır. Kişinin kendi baş etme yolları güçlendirilir.'},
+   {t:'Seslerle tartışmasını ve onlara karşı çıkmasını öneririm.',ok:0,f:'Bu öneri sıkıntıyı artırabilir. Önce güvenlik ve sakinleşme hedeflenir.'},
+   {t:'Konuşmadan ilacını verip odasına göndermeyi seçerim.',ok:0,f:'Gönüllü ilaç önerisi seçeneklerden biridir, ancak ilişki kurmadan ve açıklama yapmadan uygulanması güveni zedeler.'},
+   {t:'“Herkes bazen ses duyar” diyerek konuyu kapatırım.',ok:0,f:'Klişe güvence kişinin deneyimini küçümser ve iletişimi keser.'}]},
+  {q:'Hasta sakinleşiyor. PRN ilaç istemiyor, kulaklıkla müzik dinlemek istiyor. Sonraki adım?',o:[
+   {t:'Sakin bir alan sağlar, gözlem düzeyini ekiple belirler, olayı ve işe yarayan yöntemleri kaydedip devir teslimde paylaşırım.',ok:1,f:'Kişinin tercih ettiği sakinleşme yöntemi Safewards girişimleri arasındadır. Kayıt ve paylaşım bakımın sürekliliğini sağlar.'},
+   {t:'Servis kurallarına aykırı diye isteğini reddederim.',ok:0,f:'Gerekçesiz kısıtlama çatışma olasılığını artırır.'},
+   {t:'Durum geçtiği için kayıt tutmam.',ok:0,f:'Olayın ve kullanılan yöntemlerin kaydı hem güvenlik hem bakım planı için gereklidir.'},
+   {t:'Hastayı yalnız bırakır, gözlemi sonlandırırım.',ok:0,f:'Risk yeniden değerlendirilmeden gözlemin sonlandırılması güvenli değildir.'}]}
+ ]},
+ {n:'Lityum kullanan hastada yeni yakınmalar',d:'Bipolar I bozukluğu olan 52 yaşındaki bir kadın beş yıldır lityum kullanıyor. Yakını üç gündür kusma ve ishali olduğunu, el titremesinin kabalaştığını ve dalgın göründüğünü anlatıyor. Bir hafta önce diz ağrısı için ibuprofen başlanmış. Örnek vakadır.',s:[
+  {q:'İlk değerlendirmen ne olur?',o:[
+   {t:'Lityum toksisitesinden şüphelenir, vital bulguları ve nörolojik durumu değerlendirir, hekime hemen bildirip serum lityum, böbrek işlevi ve elektrolit istemini öneririm.',ok:1,f:'Sıvı kaybı ve NSAİİ birlikteliği lityum düzeyini yükseltebilir. Kaba tremor, gastrointestinal belirtiler ve konfüzyon toksisiteyi düşündürür.'},
+   {t:'Gastroenterit olarak değerlendirip sıvı önerir ve izlerim.',ok:0,f:'Lityum kullanan hastada bu tablo toksisite açısından acil değerlendirme gerektirir.'},
+   {t:'Titreme için ek bir doz verilmesini öneririm.',ok:0,f:'Toksisite şüphesinde doz artırmak zarar verir.'},
+   {t:'Ağrıyı azaltmak için ibuprofen dozunun artırılmasını öneririm.',ok:0,f:'NSAİİ lityum düzeyini yükseltebilir, artırılması riski büyütür.'}]},
+  {q:'Sonraki lityum dozunun saati geldi, hekim henüz dönmedi. Ne yaparsın?',o:[
+   {t:'Dozu bekletir, gerekçeyi kayda geçirir ve hekime yeniden ulaşarak talimat alırım.',ok:1,f:'Toksisite şüphesinde doz bekletilir ve durum ekiple paylaşılır.'},
+   {t:'Planlı olduğu için dozu veririm.',ok:0,f:'Toksisite şüphesi varken doz vermek tabloyu ağırlaştırabilir.'},
+   {t:'Dozu atlar, kimseye bildirmem.',ok:0,f:'Kararın gerekçesi kayda geçirilmeli ve ekiple paylaşılmalıdır.'},
+   {t:'Hastaya ek tuz tableti veririm.',ok:0,f:'Bu girişim hekim istemi olmadan yapılmaz.'}]},
+  {q:'Taburculuk eğitiminde hangisini vurgularsın?',o:[
+   {t:'İshal, kusma ya da aşırı terleme gibi sıvı kaybı durumlarında ve yeni ilaç başlarken, özellikle NSAİİ, diüretik ve ACE inhibitörlerinde ekibe danışmayı, düzenli düzey ölçümünü.',ok:1,f:'Eğitim, toksisite risklerini ve erken belirtileri tanımayı kapsar (NICE, 2014b).'},
+   {t:'Tuzu tümüyle kesmeyi.',ok:0,f:'Tuz alımındaki ani değişiklikler lityum düzeyini etkiler, tutarlı tuz ve sıvı alımı önerilir.'},
+   {t:'Kendini iyi hissettiği sürece düzey ölçümüne gerek olmadığını.',ok:0,f:'Düzenli düzey ölçümü güvenli kullanımın parçasıdır.'},
+   {t:'İshal olursa dozu artırmayı.',ok:0,f:'Sıvı kaybında düzey yükselir, doz artırımı tehlikelidir.'}]}
+ ]}
+];
+let cs;
+function cStart(ci){ cs={ci,si:0,score:0}; cRender(); }
+function cRender(){
+ const box=$('#g-case'), c=CS[cs.ci];
+ const head='<div class="row" style="margin-bottom:12px">'+CS.map((x,i)=>'<button class="btn'+(i===cs.ci?' p':'')+'" data-c="'+i+'">'+x.n+'</button>').join('')+'</div>';
+ if(cs.si>=c.s.length){
+  box.innerHTML=head+'<h3>Vaka tamamlandı</h3><p>İlk denemede doğru seçilen adım: '+cs.score+' / '+c.s.length+'</p><button class="btn p" id="c-re">Vakayı yeniden başlat</button>';
+ } else {
+  const st=c.s[cs.si];
+  box.innerHTML=head+'<p class="note" style="background:var(--card)">'+c.d+'</p><p><b>Adım '+(cs.si+1)+' / '+c.s.length+'</b></p><h3>'+st.q+'</h3><div class="opts">'+st.o.map((o,j)=>'<button data-j="'+j+'">'+o.t+'</button>').join('')+'</div><div id="c-fb"></div>';
+  let first=true;
+  box.querySelectorAll('.opts button').forEach(b=>b.addEventListener('click',()=>{
+   const o=st.o[+b.dataset.j];
+   b.classList.add(o.ok?'ok':'no');
+   if(o.ok){
+    if(first) cs.score++;
+    box.querySelectorAll('.opts button').forEach(x=>x.disabled=true);
+    $('#c-fb').innerHTML='<div class="fb"><b>Uygun yaklaşım.</b> '+o.f+'</div><button class="btn p" id="c-next">Devam et</button>';
+    $('#c-next').addEventListener('click',()=>{cs.si++;cRender();});
+    $('#c-next').focus();
+   } else {
+    b.disabled=true; first=false;
+    $('#c-fb').innerHTML='<div class="fb"><b>Yeniden düşün.</b> '+o.f+'</div>';
+   }
+  }));
+ }
+ box.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>cStart(+b.dataset.c)));
+ const re=$('#c-re'); if(re) re.addEventListener('click',()=>cStart(cs.ci));
+}
+cStart(0);
+
+/* KAVRAM KARTLARI */
+const FC=[
+ ['Akatizi','Antipsikotiklere bağlı iç huzursuzluk ve yerinde duramama. Ajitasyonla karıştırılabilir.'],
+ ['Tardif diskinezi','Uzun süreli antipsikotik kullanımında görülen istemsiz, çoğunlukla oro-fasiyal hareketler.'],
+ ['Anhedoni','Önceden zevk veren etkinliklerden zevk alamama.'],
+ ['Abuli','İstem ve amaca yönelik davranışı başlatma güçlüğü.'],
+ ['Aloji','Konuşma miktarında ya da içeriğinde belirgin azalma.'],
+ ['Düşünce uçuşması','Hızla bir konudan diğerine geçen, çağrışımları yüzeysel bağlı düşünce akışı. Manide sık görülür.'],
+ ['Basınçlı konuşma','Hızlı, araya girilmesi güç ve durdurulması zor konuşma.'],
+ ['Neolojizm','Kişinin yarattığı, başkalarınca anlamı bilinmeyen sözcükler.'],
+ ['Ekolali','Başkasının sözlerini yansılayarak tekrar etme.'],
+ ['Konfabulasyon','Bellek boşluklarının farkında olmadan uydurulmuş bilgilerle doldurulması.'],
+ ['Depersonalizasyon','Kendi beden ve zihinsel süreçlerine yabancılaşma, kendini dışarıdan izliyormuş gibi hissetme.'],
+ ['Derealizasyon','Çevrenin gerçek dışı, uzak ya da değişmiş algılanması.'],
+ ['Ambivalans','Aynı kişi ya da duruma karşı aynı anda zıt duygular taşıma.'],
+ ['Katatoni','Stupor, mutizm, negativizm, katalepsi gibi belirgin psikomotor bozukluklarla seyreden sendrom.'],
+ ['Bölme (splitting)','Kişilerin tümüyle iyi ya da tümüyle kötü olarak algılanması, ekip içinde ayrışmaya yol açabilir.'],
+ ['İçgörü','Kişinin hastalığının ve tedavi gereksiniminin farkında olma düzeyi.'],
+ ['Psikomotor retardasyon','Düşünce, konuşma ve hareketlerde belirgin yavaşlama.'],
+ ['Sanrı','Aksi yönde kanıtlara karşın sürdürülen, kültürel bağlamla açıklanamayan sabit yanlış inanç.']
+];
+let fc={o:FC.map((_,i)=>i),i:0,flip:false};
+function fRender(){
+ const box=$('#g-card'), c=FC[fc.o[fc.i]];
+ box.innerHTML='<p>Kartın üzerine dokunarak tanımı gör. Kart '+(fc.i+1)+' / '+FC.length+'</p><button class="fc" id="f-c" aria-live="polite">'+(fc.flip?'<span>'+c[1]+'</span>':'<b>'+c[0]+'</b><span style="color:var(--soft);margin-top:10px">Tanımı görmek için dokun</span>')+'</button><div class="row" style="margin-top:12px"><button class="btn" id="f-p">Önceki</button><button class="btn p" id="f-n">Sonraki</button><button class="btn" id="f-s">Karıştır</button></div>';
+ $('#f-c').addEventListener('click',()=>{fc.flip=!fc.flip;fRender();$('#f-c').focus();});
+ $('#f-p').addEventListener('click',()=>{fc.i=(fc.i-1+FC.length)%FC.length;fc.flip=false;fRender();});
+ $('#f-n').addEventListener('click',()=>{fc.i=(fc.i+1)%FC.length;fc.flip=false;fRender();});
+ $('#f-s').addEventListener('click',()=>{fc.o=shuffle(fc.o);fc.i=0;fc.flip=false;fRender();});
+}
+fRender();
+
+route();
+}
+</script>
+</body>
+</html>
