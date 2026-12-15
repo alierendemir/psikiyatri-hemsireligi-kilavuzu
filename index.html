@@ -2,7 +2,16 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Psikiyatri ve ruh sağlığı hemşireliği için kuramlar, tanılar, hastalıklar, tedavi süreçleri ve öğretici oyunlar içeren Türkçe kılavuz uygulaması.">
+<meta name="theme-color" content="#0e3a46">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Psikiyatri Kılavuzu">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>Psikiyatri hemşireliği kılavuzu</title>
 <meta name="claude:search" content="Psikiyatri ve ruh sağlığı hemşireliği için Türkçe başvuru ve öğrenme uygulaması. Tarihçe, hemşirelik kuramları, tanı sistemleri, ruhsal hastalıklar, psikofarmakoloji, psikososyal girişimler ve güncel bakım yaklaşımları bölümlere ayrılmış kartlarda sunulur, arama kutusuyla taranır. Bilgi yarışması, eşleştirme, vaka çalışması ve kavram kartları içeren bir oyun bölümü vardır. Ders kitabı özeti, klinik cep kılavuzu ve hemşirelik eğitimi aracı gibi okunabilir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -122,6 +131,48 @@ footer{background:var(--deep);color:#cfe3e7;font-size:15px}
 footer p{max-width:none}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mt{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}.tl div{grid-template-columns:64px minmax(0,1fr)}}
+/* uygulama görünümü */
+.kur{flex:none;display:inline-flex;align-items:center;gap:8px;font:600 15px var(--sans);min-height:44px;padding:8px 14px;border-radius:99px;border:0;background:var(--acc);color:#fff;cursor:pointer}
+.kur svg{width:18px;height:18px}
+.bnav{display:none}
+.kur.pay{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dugmeler{display:flex;flex-wrap:wrap;gap:10px}
+.tost{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9;background:var(--deep);color:#fff;font:500 15px var(--sans);padding:10px 16px;border-radius:12px;max-width:90vw;text-align:center}
+dialog.sheet{border:0;padding:0;margin:auto auto 0;width:min(560px,100%);max-height:85vh;border-radius:20px 20px 0 0;background:var(--card);color:var(--ink)}
+dialog.sheet::backdrop{background:rgba(6,20,24,.55)}
+dialog.sheet .sh{padding:18px 20px calc(18px + env(safe-area-inset-bottom))}
+dialog.sheet .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+dialog.sheet h2{font-size:24px;margin:0}
+dialog.sheet .x{min-width:44px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:var(--sea);color:var(--ink);font:600 20px var(--sans);cursor:pointer}
+.mlist{list-style:none;padding:0;margin:0 0 14px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mlist a{display:flex;align-items:center;min-height:52px;padding:10px 14px;border-radius:12px;background:var(--sea);text-decoration:none;font-weight:500}
+.mlist a[aria-current=page]{outline:2px solid var(--acc)}
+.isteps{padding-left:1.3em}
+.isteps li{margin:.5em 0}
+.sheet .btn{width:100%}
+@media(max-width:760px){
+ html{scroll-padding-top:110px}
+ header.top{padding:calc(8px + env(safe-area-inset-top)) 14px 10px}
+ .tb{gap:8px}
+ .brand{font-size:17px;flex:1 1 0}
+ .srch{flex:1 1 100%;order:3}
+ .srch input{min-height:42px}
+ .kur .t{display:none}
+ .kur{padding:8px 12px}
+ nav.sec{display:none}
+ .hero svg{display:none}
+ .hero h1{font-size:30px}
+ .hero p{font-size:16px}
+ .band{padding-left:14px;padding-right:14px}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ .bnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--card);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+ .bnav a,.bnav button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;font:500 12px var(--sans);color:var(--soft);text-align:center;-webkit-tap-highlight-color:transparent}
+ .bnav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ .bnav [aria-current=page]{color:var(--acc)}
+ .bnav a:focus-visible,.bnav button:focus-visible{outline:3px solid var(--acc);outline-offset:-3px;border-radius:10px}
+}
+@media(display-mode:standalone){.kurbtn{display:none!important}}
+.yuklu .kurbtn{display:none!important}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -131,10 +182,12 @@ footer p{max-width:none}
 <header class="top">
  <div class="tb">
   <a class="brand" href="#ana">Psikiyatri hemşireliği kılavuzu</a>
+  <button class="kur kurbtn" type="button" aria-label="Uygulamayı indir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="t">Uygulamayı indir</span></button>
+  <button class="kur pay paybtn" type="button" aria-label="Paylaş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span class="t">Paylaş</span></button>
   <div class="srch"><label for="q" style="position:absolute;left:-9999px">Kılavuzda ara</label><input id="q" type="search" placeholder="Ara: lityum, Peplau, deliryum, güvenlik planı…" autocomplete="off"></div>
  </div>
  <nav class="sec" aria-label="Bölümler">
-  <a href="#ana">Ana sayfa</a><a href="#tarihce">Tarihçe</a><a href="#kuramlar">Kavramlar ve kuramlar</a><a href="#tanilar">Tanılar</a><a href="#hastaliklar">Hastalıklar</a><a href="#tedavi">Tedavi süreçleri</a><a href="#roller">Roller</a><a href="#guncel">Güncel yaklaşımlar</a><a href="#oyunlar">Oyunlar</a><a href="#kaynaklar">Kaynaklar</a>
+  <a href="#ana">Ana sayfa</a><a href="#elkitabi">El kılavuzu</a><a href="#tarihce">Tarihçe</a><a href="#kuramlar">Kavramlar ve kuramlar</a><a href="#tanilar">Tanılar</a><a href="#hastaliklar">Hastalıklar</a><a href="#tedavi">Tedavi süreçleri</a><a href="#roller">Roller</a><a href="#guncel">Güncel yaklaşımlar</a><a href="#oyunlar">Oyunlar</a><a href="#kaynaklar">Kaynaklar</a>
  </nav>
 </header>
 
@@ -154,6 +207,7 @@ footer p{max-width:none}
    <div>
     <h1>Psikiyatri hemşireliği kılavuzu</h1>
     <p>Psikiyatri hemşireliğinin tarihsel gelişimini, kavramsal temellerini, tanı sistemlerini, sık görülen ruhsal hastalıkları, tedavi süreçlerini ve güncel bakım yaklaşımlarını bir arada sunan başvuru ve öğrenme aracı. Her bölüm hakemli literatüre ve güncel klinik kılavuzlara dayanır, kaynakların tamamı son bölümde bağlantılarıyla yer alır.</p>
+    <p class="dugmeler"><button class="btn p kurbtn" type="button">Uygulamayı indir</button> <button class="btn paybtn" type="button">Paylaş</button></p>
     <p class="note">Bu uygulama eğitim amaçlıdır. Klinik kararlar kurum protokollerine, güncel ulusal kılavuzlara, hekim istemine ve ekip değerlendirmesine dayanmalıdır. İlaç dozları ve izlem aralıkları ülkeye ve kuruma göre değişebilir.</p>
    </div>
    <svg viewBox="0 0 520 330" role="img" aria-label="Peplau'ya göre hemşire ile hasta arasındaki ilişkinin dört evresi: yönelim, tanımlama, yararlanma ve çözülme">
@@ -199,6 +253,7 @@ footer p{max-width:none}
   <div class="wrap">
    <h2>Bölümler</h2>
    <div class="tiles">
+    <a class="tile" href="#elkitabi"><b>El kılavuzu</b><span>Nerede ne yapılır: acil servis, AMATEM, TRSM, yoksunluk, doz aşımı, nevroz, ilaç cep kartı</span></a>
     <a class="tile" href="#tarihce"><b>Tarihçe</b><span>McLean Okulu'ndan Türkiye'deki uzmanlaşmaya uzanan gelişim çizgisi</span></a>
     <a class="tile" href="#kuramlar"><b>Kavramlar ve kuramlar</b><span>Terapötik ilişki, hemşirelik süreci, Peplau, Travelbee, Orem, Neuman, Gelgit Modeli</span></a>
     <a class="tile" href="#tanilar"><b>Tanılar</b><span>DSM-5-TR, ICD-11, NANDA-I, ruhsal durum ve risk değerlendirmesi</span></a>
@@ -207,10 +262,99 @@ footer p{max-width:none}
     <a class="tile" href="#roller"><b>Roller</b><span>Temel ve ileri uygulama, çalışma alanları, Türkiye'deki yasal çerçeve</span></a>
     <a class="tile" href="#guncel"><b>Güncel yaklaşımlar</b><span>İyileşme, travma bilgili bakım, Safewards, hak temelli hizmet, fiziksel sağlık, dijital ruh sağlığı</span></a>
     <a class="tile" href="#oyunlar"><b>Oyunlar</b><span>Bilgi yarışması, eşleştirme, vaka çalışması ve kavram kartları</span></a>
-    <a class="tile" href="#kaynaklar"><b>Kaynaklar</b><span>Doğrulanmış 37 kaynak, DOI ve bağlantılarıyla</span></a>
+    <a class="tile" href="#kaynaklar"><b>Kaynaklar</b><span>Doğrulanmış 45 kaynak, DOI ve bağlantılarıyla</span></a>
    </div>
   </div>
  </div>
+</section>
+
+<!-- EL KILAVUZU -->
+<section class="view" id="v-elkitabi" data-n="El kılavuzu" hidden>
+ <div class="band"><div class="wrap">
+  <h2>El kılavuzu: nerede, ne yapılır</h2>
+  <p class="lead">Sahada hızlı başvuru için kısa kartlar. Her uygulamada kurum protokolü ve hekim istemi esas alınır, buradaki bilgiler eğitim amaçlıdır.</p>
+
+  <div class="c" data-t="Hemen bildir acil işaretler NMS serotonin sendromu lityum toksisitesi deliryum tremens opioid doz aşımı"><h3>Hemen bildir</h3><ul>
+   <li><b>Nöroleptik malign sendrom:</b> Ateş, kas rijiditesi, otonomik dengesizlik, bilinç değişikliği.</li>
+   <li><b>Serotonin sendromu:</b> Ajitasyon, hipertermi, terleme, taşikardi, klonus.</li>
+   <li><b>Lityum toksisitesi:</b> Kaba tremor, kusma, ishal, ataksi, dizartri, konfüzyon.</li>
+   <li><b>Deliryum tremens ve yoksunluk nöbeti:</b> Konfüzyon, varsanılar, otonomik bulgular, nöbet.</li>
+   <li><b>Opioid doz aşımı:</b> Yanıtsızlık, yavaş ya da durmuş solunum, iğne ucu pupil. 112 aranır.</li>
+  </ul></div>
+
+  <h3>Nerede</h3>
+  <div class="grid">
+   <div class="c" data-t="Acil servis psikiyatrik acil ajitasyon intoksikasyon"><h3>Acil servis</h3><ul><li>Önce güvenlik: kişi, ekip ve diğer hastalar.</li><li>Ruhsal tabloyu taklit edebilecek bedensel nedenler (deliryum, intoksikasyon, hipoglisemi, kafa travması) hekimle birlikte gözden geçirilir.</li><li>İntihar ve şiddet riski değerlendirilir, kişi yalnız bırakılmaz.</li><li>Ajitasyonda ilk adım de-eskalasyondur, hızlı sakinleştirme yalnızca bu adımlar sonuç vermezse gündeme gelir.</li></ul><cite>NICE (2015), NICE (2022b)</cite></div>
+   <div class="c" data-t="Akut yataklı psikiyatri servisi gözlem terapötik ortam"><h3>Akut yataklı servis</h3><ul><li>Kabulde ruhsal durum muayenesi, risk değerlendirmesi ve fiziksel sağlık taraması.</li><li>Gözlem düzeyi ekip kararıyla belirlenir ve düzenli gözden geçirilir.</li><li>Terapötik ortamın korunması, gün yapısı ve Safewards girişimleri.</li><li>İlaç yan etkilerinin ve metabolik değerlerin izlemi.</li></ul><cite>Bowers (2014), NICE (2014a)</cite></div>
+   <div class="c" data-t="AMATEM ÇEMATEM bağımlılık danışma arındırma rehabilitasyon merkezi yönetmelik"><h3>AMATEM ve ÇEMATEM</h3><p>Uygulamada AMATEM (yetişkin) ve ÇEMATEM (çocuk ve ergen) adlarıyla bilinen bağımlılık tedavi birimleri, 2019 yönetmeliğinde üç tür merkez olarak tanımlanır:</p><ul><li><b>Danışma merkezi:</b> İlk başvuru, değerlendirme ve yönlendirme.</li><li><b>Arındırma merkezi (ayakta ya da yataklı):</b> Maddenin vücuttan uzaklaştırılması ve yoksunluk belirtilerinin giderilmesi. Hemşire yoksunluğu ölçekle izler (alkolde CIWA-Ar, opioidde COWS).</li><li><b>Rehabilitasyon merkezi (ayakta ya da yataklı):</b> Arındırma sonrasında yoksunluğun sürdürülmesi ve işlevselliğin yeniden kazanılması. Motivasyonel görüşme, nüks önleme ve aile çalışması öne çıkar.</li></ul><p>Yönetmelik 18 yaş altı hastalar için ayrı birim düzenlemesi ve çocuk gelişimci görevlendirilmesini öngörür.</p><cite>Sağlık Bakanlığı (2019), Sullivan ve ark. (1989), Wesson ve Ling (2003)</cite></div>
+   <div class="c" data-t="TRSM toplum ruh sağlığı merkezi ağır ruhsal bozukluk"><h3>Toplum ruh sağlığı merkezi</h3><p>Şizofreni ve benzeri psikotik bozukluklar ile duygudurum bozuklukları gibi ağır ve süregen ruhsal bozukluğu olan kişilere, kendi ortamlarında ve birinci basamakla bütünleşik izlem sunar. Hemşirelik odağı ilaç izlemi, psikoeğitim, erken uyarı işaretleri, işlevsellik ve iyileşme hedefleridir.</p><cite>Sağlık Bakanlığı (2014), WHO (2021)</cite></div>
+   <div class="c" data-t="Konsültasyon liyezon genel hastane deliryum taraması"><h3>Konsültasyon-liyezon</h3><ul><li>Genel hastane servislerinde deliryum taraması (CAM) ve değişken bilinç tablolarının izlenmesi.</li><li>Kendine zarar verme sonrası psikososyal değerlendirme.</li><li>Servis ekibine ruhsal bakım danışmanlığı ve hasta ile aile için destek.</li></ul><cite>Inouye ve ark. (1990), NICE (2022b)</cite></div>
+  </div>
+
+  <h3>Ne yapılır</h3>
+
+  <details class="d" data-t="Alkol yoksunluğu CIWA-Ar benzodiazepin tiamin Wernicke deliryum tremens nöbet"><summary><h3>Alkol yoksunluğu</h3><small>CIWA-Ar, tiamin, nöbet</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Ne zaman yatış</p><p>Yoksunluk nöbeti ya da deliryum tremens riski yüksek olanlarda yatışla izlem önerilir. Kırılgan gruplarda eşik daha düşük tutulur, 16 yaş altındakiler yatırılarak izlenir.</p>
+    <p class="k">İlaç</p><ul><li>Benzodiazepin ya da karbamazepin kullanılır. 24 saat izlem olan birimlerde belirtiye dayalı doz şeması uygulanır.</li><li>CIWA-Ar klinik değerlendirmeye yardımcı araç olarak kullanılır.</li><li><b>Deliryum tremens:</b> İlk seçenek oral lorazepamdır, yetersiz kalırsa parenteral lorazepam ya da haloperidol.</li><li><b>Yoksunluk nöbeti:</b> Hızlı etkili benzodiazepin (lorazepam). Fenitoin önerilmez.</li></ul></div>
+    <div><p class="k">Tiamin</p><ul><li>Riskli zararlı ya da bağımlı içicilere ağızdan koruyucu tiamin.</li><li>Yetersiz beslenmiş ya da dekompanse karaciğer hastalığı olup acile başvuran ya da yatan kişiye önce parenteral, sonra oral tiamin.</li><li>Wernicke ensefalopatisinden kuşkulanılırsa en az 5 gün parenteral, ardından oral tiamin.</li></ul>
+    <p class="k">Hemşirelik</p><ul><li>Düzenli CIWA-Ar puanlaması, vital bulgular, bilinç ve yönelim.</li><li>Nöbet ve düşme önlemleri, sakin ve iyi aydınlatılmış ortam.</li><li>Sıvı alımı ve beslenme izlemi.</li><li>Arındırma sonrasında rehabilitasyona yönlendirme.</li></ul></div>
+   </div>
+   <cite>NICE (2010), Sullivan ve ark. (1989)</cite>
+  </div></details>
+
+  <details class="d" data-t="Opioid yoksunluğu COWS buprenorfin metadon idame tedavisi"><summary><h3>Opioid yoksunluğu ve idame tedavisi</h3><small>COWS, buprenorfin, metadon</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Değerlendirme</p><p>COWS (Clinical Opiate Withdrawal Scale) on bir maddeden oluşur ve yoksunluk şiddetini derecelendirir. Yüksek düzeyde bağımlı ve henüz yoksunlukta olmayan kişiye verilen buprenorfin yoksunluğu tetikleyebilir. Bu nedenle ilk doz öncesinde yoksunluk belirtileri ölçekle belgelenir.</p></div>
+    <div><p class="k">Tedavi ve hemşirelik</p><ul><li>DSÖ, opioid bağımlılığında metadon ya da buprenorfinle yürütülen tedavinin psikososyal destekle birlikte sunulmasını önerir.</li><li>İlaç alımının gözlenmesi, doz saatinin ve yan etkilerin kaydı.</li><li>Doz aşımı riskinin ve naloksonun kişiyle ve ailesiyle konuşulması.</li></ul></div>
+   </div>
+   <cite>Wesson ve Ling (2003), WHO (2009)</cite>
+  </div></details>
+
+  <details class="d" data-t="Opioid doz aşımı nalokson hava yolu solunum"><summary><h3>Opioid doz aşımı</h3><small>Hava yolu, solunum, nalokson</small></summary><div class="in">
+   <ol class="isteps">
+    <li>112 aranır, kişi yalnız bırakılmaz.</li>
+    <li>Hava yolu açılır ve solunum desteklenir.</li>
+    <li>Nalokson uygulanır. İntravenöz, intramüsküler, subkütan ve intranazal yollarla etkilidir, eldeki forma göre yol seçilir.</li>
+    <li>Kusma, nöbet ya da düzensiz solunum varsa kişi yan yatırılır.</li>
+    <li>Yanıt alındıktan sonra bilinç ve solunum, tam iyileşmeye kadar yakından izlenir.</li>
+   </ol>
+   <p>DSÖ, opioid doz aşımına tanık olabilecek kişilerin naloksona erişmesini ve kullanımı konusunda eğitilmesini önerir.</p>
+   <cite>WHO (2014)</cite>
+  </div></details>
+
+  <details class="d" data-t="Nevroz anksiyete panik bozukluk yaygın anksiyete OKB somatik basamaklı bakım"><summary><h3>Nevroz: anksiyete, panik, OKB, bedensel sıkıntı</h3><small>ICD-11 karşılıkları ve basamaklı bakım</small></summary><div class="in">
+   <p>"Nevroz" bugün resmî bir tanı terimi olarak kullanılmaz. ICD-10'daki F40–F48 grubunun karşılıkları ICD-11'de ayrı başlıklara dağılır: anksiyete ya da korku ilişkili bozukluklar (6B0), obsesif-kompulsif ve ilişkili bozukluklar (6B2), stresle özgül olarak ilişkili bozukluklar (6B4), dissosiyatif bozukluklar (6B6) ve bedensel sıkıntı bozukluğu (6C20).</p>
+   <div class="cols">
+    <div><p class="k">Yaygın anksiyete ve panik bozukluk</p><ul><li>Basamaklı bakım: tanıma ve psikoeğitimle başlar, düşük yoğunluklu psikolojik girişimlerle sürer, gerekirse yüksek yoğunluklu psikolojik tedavi ya da ilaç eklenir.</li><li>İlaç gerektiğinde SSRI önerilir, yaygın anksiyete bozukluğunda ilk seçenek sertralindir.</li><li>Benzodiazepinler yaygın anksiyete bozukluğunda kısa süreli kriz yönetimi dışında önerilmez. Panik bozuklukta uzun dönem sonuçları daha kötü olduğu için önerilmez.</li></ul></div>
+    <div><p class="k">Hemşirelik</p><ul><li>Panik atakta sakin kalma, kısa ve net yönergeler, kişinin güvende olduğunun hatırlatılması.</li><li>Bedensel belirtilerde tıbbi değerlendirmenin tamamlandığından emin olma.</li><li>Kaygı ve bedensel duyumlar arasındaki ilişkiye dair psikoeğitim.</li><li>Kaçınma davranışlarının izlenmesi, aşamalı maruz bırakma çalışmalarına destek.</li></ul></div>
+   </div>
+   <cite>WHO (2022), NICE (2011)</cite>
+  </div></details>
+
+  <details class="d" data-t="Hızlı sakinleştirme lorazepam haloperidol prometazin izlem ajitasyon"><summary><h3>Hızlı sakinleştirme ve izlem</h3><small>Ajitasyon ve saldırganlık</small></summary><div class="in">
+   <div class="cols">
+    <div><p class="k">Ne zaman</p><p>Kısıtlayıcı girişimler de-eskalasyon ve gerektiğinde verilen ilaç (PRN) sonuç vermediğinde gündeme gelir.</p>
+    <p class="k">Seçenekler</p><ul><li>Tek başına IM lorazepam ya da IM haloperidol ile IM prometazin birlikte.</li><li>EKG yoksa, kardiyovasküler hastalık ya da uzun QT varsa ya da kişi daha önce antipsikotik kullanmamışsa lorazepam tercih edilir.</li></ul></div>
+    <div><p class="k">İzlem</p><p>Nabız, kan basıncı, solunum sayısı, ateş, hidrasyon ve bilinç düzeyi, yan etkilerle birlikte en az saatte bir izlenir. Şu durumlarda 15 dakikada bir izlenir:</p><ul><li>BNF üst dozu aşıldıysa.</li><li>Kişi uyuyor ya da sedatize görünüyorsa.</li><li>Alkol ya da madde almışsa.</li><li>Fiziksel bir sağlık sorunu varsa ya da kısıtlama sırasında yaralandıysa.</li></ul></div>
+   </div>
+   <p><a href="#tedavi">De-eskalasyon adımları: Tedavi süreçleri</a></p>
+   <cite>NICE (2015)</cite>
+  </div></details>
+
+  <details class="d" data-t="İlaç cep kartı lityum klozapin uzun etkili enjeksiyon benzodiazepin antipsikotik"><summary><h3>İlaç cep kartı</h3><small>Lityum, klozapin, LAI, benzodiazepin</small></summary><div class="in">
+   <ul>
+    <li><b>Lityum:</b> İdamede serum düzeyi çoğu kişide 0,6–0,8 mmol/L hedeflenir. Kan son dozdan yaklaşık 12 saat sonra alınır. Dehidratasyon, NSAİİ, ACE inhibitörü ve tiyazid düzeyi yükseltebilir.</li>
+    <li><b>Klozapin:</b> Protokole göre nötrofil sayımı, ilk haftalarda miyokardit belirtileri, kabızlık ve ileus. Sigarayı bırakma kan düzeyini yükseltebilir.</li>
+    <li><b>Uzun etkili enjeksiyonlar:</b> Uygulama yeri rotasyonu, randevu takibi, kişinin tercihlerinin kaydı.</li>
+    <li><b>Benzodiazepinler:</b> Kısa süreli kullanım, alkol ve opioidlerle birlikte solunum depresyonu, yaşlılarda düşme.</li>
+    <li><b>Antipsikotikler:</b> Ekstrapiramidal yan etkiler ve metabolik izlem.</li>
+   </ul>
+   <p><a href="#tedavi">Ayrıntılar: Tedavi süreçleri</a></p>
+   <cite>NICE (2014b), ADA ve ark. (2004)</cite>
+  </div></details>
+
+ </div></div>
 </section>
 
 <!-- TARİHÇE -->
@@ -686,8 +830,11 @@ footer p{max-width:none}
    <li data-t="Leamy 2011 CHIME personal recovery">Leamy, M., Bird, V., Le Boutillier, C., Williams, J. ve Slade, M. (2011). Conceptual framework for personal recovery in mental health: Systematic review and narrative synthesis. <i>The British Journal of Psychiatry, 199</i>(6), 445–452. <a href="https://doi.org/10.1192/bjp.bp.110.083733">https://doi.org/10.1192/bjp.bp.110.083733</a></li>
    <li data-t="Linehan 1993 DBT borderline">Linehan, M. M. (1993). <i>Cognitive-behavioral treatment of borderline personality disorder</i>. Guilford Press. <a href="https://openalex.org/W1637267194">https://openalex.org/W1637267194</a></li>
    <li data-t="Miller Rollnick 2013 motivational interviewing">Miller, W. R. ve Rollnick, S. (2013). <i>Motivational interviewing: Helping people change</i> (3. baskı). Guilford Press. <a href="https://openalex.org/W3018382390">https://openalex.org/W3018382390</a></li>
+   <li data-t="NICE 2010 CG100 alcohol-use disorders physical complications">National Institute for Health and Care Excellence. (2010). <i>Alcohol-use disorders: Diagnosis and management of physical complications</i> (CG100). <a href="https://www.nice.org.uk/guidance/cg100">https://www.nice.org.uk/guidance/cg100</a></li>
+   <li data-t="NICE 2011 CG113 generalised anxiety disorder panic disorder">National Institute for Health and Care Excellence. (2011). <i>Generalised anxiety disorder and panic disorder in adults: Management</i> (CG113). <a href="https://www.nice.org.uk/guidance/cg113">https://www.nice.org.uk/guidance/cg113</a></li>
    <li data-t="NICE 2014a CG178 psychosis schizophrenia">National Institute for Health and Care Excellence. (2014a). <i>Psychosis and schizophrenia in adults: Prevention and management</i> (CG178). <a href="https://www.nice.org.uk/guidance/cg178">https://www.nice.org.uk/guidance/cg178</a></li>
    <li data-t="NICE 2014b CG185 bipolar">National Institute for Health and Care Excellence. (2014b). <i>Bipolar disorder: Assessment and management</i> (CG185). <a href="https://www.nice.org.uk/guidance/cg185">https://www.nice.org.uk/guidance/cg185</a></li>
+   <li data-t="NICE 2015 NG10 violence aggression rapid tranquillisation">National Institute for Health and Care Excellence. (2015). <i>Violence and aggression: Short-term management in mental health, health and community settings</i> (NG10). <a href="https://www.nice.org.uk/guidance/ng10">https://www.nice.org.uk/guidance/ng10</a></li>
    <li data-t="NICE 2022a NG222 depression">National Institute for Health and Care Excellence. (2022a). <i>Depression in adults: Treatment and management</i> (NG222). <a href="https://www.nice.org.uk/guidance/ng222">https://www.nice.org.uk/guidance/ng222</a></li>
    <li data-t="NICE 2022b NG225 self-harm">National Institute for Health and Care Excellence. (2022b). <i>Self-harm: Assessment, management and preventing recurrence</i> (NG225). <a href="https://www.nice.org.uk/guidance/ng225">https://www.nice.org.uk/guidance/ng225</a></li>
    <li data-t="Neuman Fawcett 2011 systems model">Neuman, B. ve Fawcett, J. (2011). <i>The Neuman systems model</i> (5. baskı). Pearson. <a href="https://openalex.org/W1487045466">https://openalex.org/W1487045466</a></li>
@@ -696,6 +843,8 @@ footer p{max-width:none}
    <li data-t="Peplau 1952 interpersonal relations in nursing">Peplau, H. E. (1952). <i>Interpersonal relations in nursing</i>. G. P. Putnam's Sons. <a href="https://openlibrary.org/works/OL4616128W">https://openlibrary.org/works/OL4616128W</a></li>
    <li data-t="Peplau 1997 theory of interpersonal relations">Peplau, H. E. (1997). Peplau's theory of interpersonal relations. <i>Nursing Science Quarterly, 10</i>(4), 162–167. <a href="https://doi.org/10.1177/089431849701000407">https://doi.org/10.1177/089431849701000407</a></li>
    <li data-t="Prochaska DiClemente 1983 stages of change">Prochaska, J. O. ve DiClemente, C. C. (1983). Stages and processes of self-change of smoking: Toward an integrative model of change. <i>Journal of Consulting and Clinical Psychology, 51</i>(3), 390–395. <a href="https://doi.org/10.1037/0022-006X.51.3.390">https://doi.org/10.1037/0022-006X.51.3.390</a></li>
+   <li data-t="Sağlık Bakanlığı 2019 bağımlılık danışma arındırma rehabilitasyon merkezleri yönetmelik">Sağlık Bakanlığı. (2019). Bağımlılık danışma, arındırma ve rehabilitasyon merkezleri hakkında yönetmelik. <i>Resmî Gazete</i>, 10 Mart 2019, Sayı 30710. <a href="https://www.lexpera.com.tr/mevzuat/yonetmelikler/bagimlilik-danisma-arindirma-ve-rehabilitasyon-merkezleri-hakkinda-yonetmelik">https://www.lexpera.com.tr/mevzuat/yonetmelikler/bagimlilik-danisma-arindirma-ve-rehabilitasyon-merkezleri-hakkinda-yonetmelik</a></li>
+   <li data-t="Sağlık Bakanlığı 2014 toplum ruh sağlığı merkezleri yönerge">Sağlık Bakanlığı. (2014). <i>Toplum ruh sağlığı merkezleri hakkında yönerge</i> (Sayı 9453, 6 Mart 2014). <a href="https://www.lexpera.com.tr/mevzuat/yonergeler/toplum-ruh-sagligi-merkezleri-hakkinda-yonerge-9453">https://www.lexpera.com.tr/mevzuat/yonergeler/toplum-ruh-sagligi-merkezleri-hakkinda-yonerge-9453</a></li>
    <li data-t="SAMHSA 2014 trauma-informed approach">Substance Abuse and Mental Health Services Administration. (2014). <i>SAMHSA's concept of trauma and guidance for a trauma-informed approach</i> (HHS Publication No. SMA 14-4884). <a href="https://ncsacw.acf.hhs.gov/userfiles/files/SAMHSA_Trauma.pdf">https://ncsacw.acf.hhs.gov/userfiles/files/SAMHSA_Trauma.pdf</a></li>
    <li data-t="Stanley Brown 2012 safety planning intervention">Stanley, B. ve Brown, G. K. (2012). Safety planning intervention: A brief intervention to mitigate suicide risk. <i>Cognitive and Behavioral Practice, 19</i>(2), 256–264. <a href="https://doi.org/10.1016/j.cbpra.2011.01.001">https://doi.org/10.1016/j.cbpra.2011.01.001</a></li>
    <li data-t="Sullivan 1989 CIWA-Ar">Sullivan, J. T., Sykora, K., Schneiderman, J., Naranjo, C. A. ve Sellers, E. M. (1989). Assessment of alcohol withdrawal: The revised Clinical Institute Withdrawal Assessment for Alcohol scale (CIWA-Ar). <i>British Journal of Addiction, 84</i>(11), 1353–1357. <a href="https://doi.org/10.1111/j.1360-0443.1989.tb00737.x">https://doi.org/10.1111/j.1360-0443.1989.tb00737.x</a></li>
@@ -703,6 +852,9 @@ footer p{max-width:none}
    <li data-t="Tel Sabancıoğulları 2014 doktora tezleri">Tel, H. ve Sabancıoğulları, S. (2014). Psikiyatri hemşireliği doktora tezlerinin özellikleri. <i>Dokuz Eylül Üniversitesi Hemşirelik Fakültesi Elektronik Dergisi, 7</i>(3), 178–185. <a href="https://dergipark.org.tr/tr/pub/deuhfed/issue/46807/586971">https://dergipark.org.tr/tr/pub/deuhfed/issue/46807/586971</a></li>
    <li data-t="Torous 2021 digital psychiatry">Torous, J., Bucci, S., Bell, I. H., Kessing, L. V., Faurholt-Jepsen, M. ve ark. (2021). The growing field of digital psychiatry: Current evidence and the future of apps, social media, chatbots, and virtual reality. <i>World Psychiatry, 20</i>(3), 318–335. <a href="https://doi.org/10.1002/wps.20883">https://doi.org/10.1002/wps.20883</a></li>
    <li data-t="Travelbee 1971 interpersonal aspects of nursing">Travelbee, J. (1971). <i>Interpersonal aspects of nursing</i> (2. baskı). F. A. Davis. <a href="https://www.nursology.net/nurse-theories/interpersonal-aspects-of-nursing">https://www.nursology.net/nurse-theories/interpersonal-aspects-of-nursing</a></li>
+   <li data-t="Wesson Ling 2003 COWS Clinical Opiate Withdrawal Scale">Wesson, D. R. ve Ling, W. (2003). The Clinical Opiate Withdrawal Scale (COWS). <i>Journal of Psychoactive Drugs, 35</i>(2), 253–259. <a href="https://doi.org/10.1080/02791072.2003.10400007">https://doi.org/10.1080/02791072.2003.10400007</a></li>
+   <li data-t="WHO 2009 opioid dependence psychosocially assisted pharmacological treatment">World Health Organization. (2009). <i>Guidelines for the psychosocially assisted pharmacological treatment of opioid dependence</i>. <a href="https://www.who.int/publications/i/item/9789241547543">https://www.who.int/publications/i/item/9789241547543</a></li>
+   <li data-t="WHO 2014 community management of opioid overdose naloxone">World Health Organization. (2014). <i>Community management of opioid overdose</i>. <a href="https://www.who.int/publications/i/item/community-management-of-opioid-overdose">https://www.who.int/publications/i/item/community-management-of-opioid-overdose</a></li>
    <li data-t="WHO 2021 community mental health services guidance">World Health Organization. (2021). <i>Guidance on community mental health services: Promoting person-centred and rights-based approaches</i>. <a href="https://www.who.int/publications/i/item/9789240025707">https://www.who.int/publications/i/item/9789240025707</a></li>
    <li data-t="WHO 2022 ICD-11">World Health Organization. (2022). <i>International classification of diseases, 11th revision (ICD-11)</i>. <a href="https://www.who.int/standards/classifications/classification-of-diseases">https://www.who.int/standards/classifications/classification-of-diseases</a></li>
   </ol>
@@ -717,13 +869,42 @@ footer p{max-width:none}
  </div>
 </footer>
 
+<div class="tost" id="tost" role="status" aria-live="polite" hidden></div>
+
+<nav class="bnav" aria-label="Hızlı geçiş">
+ <a href="#ana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Ana sayfa</a>
+ <a href="#hastaliklar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 14h9"/></svg>Hastalıklar</a>
+ <a href="#elkitabi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/><path d="M10 8h5"/></svg>El kılavuzu</a>
+ <a href="#oyunlar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".8"/><circle cx="18" cy="13.5" r=".8"/></svg>Oyunlar</a>
+ <button type="button" id="menuac" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menü</button>
+</nav>
+
+<dialog class="sheet" id="menu" aria-labelledby="menu-b">
+ <div class="sh">
+  <div class="hd"><h2 id="menu-b">Bölümler</h2><button class="x" type="button" data-kapat aria-label="Kapat">×</button></div>
+  <ul class="mlist"><li><a href="#ana">Ana sayfa</a></li><li><a href="#elkitabi">El kılavuzu</a></li><li><a href="#tarihce">Tarihçe</a></li><li><a href="#kuramlar">Kavramlar ve kuramlar</a></li><li><a href="#tanilar">Tanılar</a></li><li><a href="#hastaliklar">Hastalıklar</a></li><li><a href="#tedavi">Tedavi süreçleri</a></li><li><a href="#roller">Roller</a></li><li><a href="#guncel">Güncel yaklaşımlar</a></li><li><a href="#oyunlar">Oyunlar</a></li><li><a href="#kaynaklar">Kaynaklar</a></li></ul>
+  <p class="dugmeler"><button class="btn p kurbtn" type="button">Uygulamayı indir</button> <button class="btn paybtn" type="button">Paylaş</button></p>
+ </div>
+</dialog>
+
+<dialog class="sheet" id="kurdlg" aria-labelledby="kur-b">
+ <div class="sh">
+  <div class="hd"><h2 id="kur-b">Uygulamayı indir</h2><button class="x" type="button" data-kapat aria-label="Kapat">×</button></div>
+  <p>Kılavuz telefonuna ya da bilgisayarına uygulama olarak eklenir, ana ekrandaki simgesiyle açılır ve bir kez açıldıktan sonra internet olmadan da çalışır.</p>
+  <div id="kur-ios" hidden><p><b>iPhone ve iPad (Safari)</b></p><ol class="isteps"><li>Ekranın altındaki <b>Paylaş</b> simgesine dokun.</li><li>Listeden <b>Ana Ekrana Ekle</b> seçeneğini seç.</li><li>Sağ üstteki <b>Ekle</b> düğmesine dokun.</li></ol></div>
+  <div id="kur-and" hidden><p><b>Android (Chrome)</b></p><ol class="isteps"><li>Sağ üstteki <b>⋮</b> menüsünü aç.</li><li><b>Uygulamayı yükle</b> ya da <b>Ana ekrana ekle</b> seçeneğine dokun.</li><li>Açılan pencerede <b>Yükle</b> düğmesine dokun.</li></ol></div>
+  <div id="kur-pc" hidden><p><b>Bilgisayar (Chrome ya da Edge)</b></p><ol class="isteps"><li>Adres çubuğunun sağındaki <b>yükle</b> simgesine tıkla.</li><li>Açılan pencerede <b>Yükle</b> düğmesini seç.</li></ol></div>
+  <button class="btn" type="button" data-kapat>Tamam</button>
+ </div>
+</dialog>
+
 <script>
 {
 const $=s=>document.querySelector(s);
 const $$=s=>[...document.querySelectorAll(s)];
 const views=$$('section.view');
 const names=views.map(v=>v.id.slice(2));
-const links=$$('nav.sec a');
+const links=$$('nav.sec a, .bnav a, .mlist a');
 const res=$('#sonuc'), list=$('#sonuc-liste'), q=$('#q');
 let pending=null;
 
@@ -966,6 +1147,48 @@ function fRender(){
 fRender();
 
 route();
+}
+</script>
+
+<script>
+{
+const menu=document.getElementById('menu'), kd=document.getElementById('kurdlg');
+document.getElementById('menuac').addEventListener('click',()=>menu.showModal());
+document.querySelectorAll('dialog [data-kapat]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
+document.querySelectorAll('dialog.sheet').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+menu.querySelectorAll('.mlist a').forEach(a=>a.addEventListener('click',()=>menu.close()));
+let istem=null;
+const ua=navigator.userAgent;
+const ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const android=/Android/i.test(ua);
+const bagimsiz=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+if(bagimsiz) document.documentElement.classList.add('yuklu');
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();istem=e});
+window.addEventListener('appinstalled',()=>{istem=null;document.documentElement.classList.add('yuklu');if(kd.open)kd.close()});
+function yonerge(){
+ document.getElementById('kur-ios').hidden=!ios;
+ document.getElementById('kur-and').hidden=ios||!android;
+ document.getElementById('kur-pc').hidden=ios||android;
+ if(menu.open) menu.close();
+ kd.showModal();
+}
+document.querySelectorAll('.kurbtn').forEach(b=>b.addEventListener('click',async()=>{
+ if(istem){ const e=istem; istem=null; e.prompt(); try{await e.userChoice}catch(_){}
+  if(menu.open) menu.close(); return; }
+ yonerge();
+}));
+const tost=document.getElementById('tost');
+function bildir(m){tost.textContent=m;tost.hidden=false;clearTimeout(bildir.t);bildir.t=setTimeout(()=>{tost.hidden=true},2600)}
+document.querySelectorAll('.paybtn').forEach(b=>b.addEventListener('click',async()=>{
+ const url=location.origin+location.pathname;
+ const veri={title:'Psikiyatri Hemşireliği Kılavuzu',text:'Psikiyatri hemşireliği için başvuru ve öğrenme uygulaması',url};
+ if(navigator.share){ try{await navigator.share(veri)}catch(_){} return; }
+ try{await navigator.clipboard.writeText(url);bildir('Bağlantı kopyalandı')}
+ catch(_){prompt('Bağlantıyı kopyala:',url)}
+}));
+if('serviceWorker' in navigator && location.protocol==='https:'){
+ addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
 }
 </script>
 </body>
